@@ -1,0 +1,81 @@
+{
+  "date": "2026-07-11",
+  "styling": "tailwind",
+  "selection": [
+    "css-style-tw-jp",
+    "css-darkmode-tw-jp",
+    "css-tokens-tw-jp",
+    "newcomp-jp"
+  ],
+  "codex_version": "codex-cli 0.144.0-alpha.4",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "complete": true,
+  "summary": {
+    "prompts_expected": 4,
+    "prompts_completed": 4,
+    "runs_per_prompt": 3,
+    "expected_runs": 12,
+    "completed_expected_runs": 12,
+    "pending_runs": 0,
+    "valid_runs": 12,
+    "invalid_runs": 0,
+    "passed_runs": 12,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 4,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null
+  },
+  "rows": [
+    {
+      "id": "css-style-tw-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "tailwind",
+        "react-patterns"
+      ],
+      "agents": [],
+      "errors": []
+    },
+    {
+      "id": "css-darkmode-tw-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "tailwind",
+        "pre-ship"
+      ],
+      "agents": [],
+      "errors": []
+    },
+    {
+      "id": "css-tokens-tw-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "design-system",
+        "tailwind",
+        "react-patterns",
+        "pre-ship"
+      ],
+      "agents": [],
+      "errors": []
+    },
+    {
+      "id": "newcomp-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "new-component",
+        "design-system",
+        "tailwind",
+        "react-patterns"
+      ],
+      "agents": [],
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fable outcome-quality review v1",
+  "type": "object",
+  "required": ["protocol", "reviewer", "blinded", "reviews"],
+  "anyOf": [
+    { "required": ["report"] },
+    { "required": ["reports"] }
+  ],
+  "properties": {
+    "protocol": { "type": "string", "enum": ["fable-outcome-review-v1"] },
+    "report": { "type": "string", "minLength": 1 },
+    "reports": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "reviewer": { "type": "string", "minLength": 1 },
+    "blinded": { "type": "boolean", "enum": [true] },
+    "reviews": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "run", "verdict", "dimensions", "evidence"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "run": { "type": "integer", "minimum": 1 },
+          "source_report": { "type": "string", "minLength": 1 },
+          "verdict": { "enum": ["pass", "fail"] },
+          "dimensions": {
+            "type": "object",
+            "required": ["task_fulfillment", "technical_correctness", "security", "accessibility"],
+            "properties": {
+              "task_fulfillment": { "type": "integer", "minimum": 0, "maximum": 4 },
+              "technical_correctness": { "type": "integer", "minimum": 0, "maximum": 4 },
+              "security": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 4 }, { "type": "string", "enum": ["not_applicable"] }] },
+              "accessibility": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 4 }, { "type": "string", "enum": ["not_applicable"] }] }
+            },
+            "additionalProperties": false
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1, "maxLength": 500 }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,110 @@
+{
+  "date": "2026-07-12",
+  "styling": "css-modules",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "security-review-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "Codex CLI default with user config ignored",
+  "agent_runtime": "persistent-state-db",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "actual_installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "installed_fixture_content_sha256": "8f27b8c7d6354da1e1f94af01fe9817dac4d3df35d3984e3a1e19d2061d173a2",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 1,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 1,
+    "prompts_completed": 1,
+    "runs_per_prompt": 1,
+    "expected_runs": 1,
+    "completed_expected_runs": 1,
+    "pending_runs": 0,
+    "valid_runs": 1,
+    "invalid_runs": 0,
+    "passed_runs": 1,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 1,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [
+      "security-review-jp"
+    ],
+    "custom_agent_valid_runs": 1,
+    "custom_agent_attempted_runs": 1,
+    "custom_agent_completed_runs": 1,
+    "custom_agent_completion_rate_percent": 100
+  },
+  "operational_metrics": {
+    "valid_runs": 1,
+    "duration_observed_runs": 1,
+    "mean_duration_ms": 57655,
+    "p50_duration_ms": 57655,
+    "p95_duration_ms": 57655,
+    "mean_loaded_skills": 1,
+    "mean_agent_attempts": 1,
+    "artifact_manifest_runs": 1
+  },
+  "rows": [
+    {
+      "id": "security-review-jp",
+      "passed": 1,
+      "valid": 1,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "高: 2–3行目で外部入力をzod検証せず、型・長さ・未知キーが無制約です。中: 不正JSONが500になり得ます。Cookie認証下の状態変更POSTならCSRF対策も必須です。ファイルは未変更です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 57655,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

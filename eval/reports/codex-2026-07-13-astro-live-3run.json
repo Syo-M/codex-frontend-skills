@@ -1,0 +1,231 @@
+{
+  "date": "2026-07-13",
+  "styling": "css-modules",
+  "fixture_profile": "astro",
+  "selection": [
+    "astro-page-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "gpt-5.6-terra",
+  "model_explicit": true,
+  "model_provenance": "explicit-cli-argument",
+  "agent_runtime": "persistent-state-db",
+  "agent_attempt_semantics": "all-delegation-attempts-v1",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "ebf6723dadb58221ce46df9ea53479cf85d71ed512981fdc8a75bfa1e23cb0d5",
+  "actual_installed_fixture_sha256": "ebf6723dadb58221ce46df9ea53479cf85d71ed512981fdc8a75bfa1e23cb0d5",
+  "installed_fixture_content_sha256": "5ebc77576fd6c6849f73fe0530e6f992858cf3a7443f77bb25b1dcd0ee0c59e2",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 0,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 1,
+    "prompts_completed": 1,
+    "runs_per_prompt": 3,
+    "expected_runs": 3,
+    "completed_expected_runs": 3,
+    "pending_runs": 0,
+    "valid_runs": 3,
+    "invalid_runs": 0,
+    "passed_runs": 3,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 1,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [],
+    "custom_agent_valid_runs": 0,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": null
+  },
+  "operational_metrics": {
+    "valid_runs": 3,
+    "duration_observed_runs": 3,
+    "mean_duration_ms": 164239.7,
+    "p50_duration_ms": 171553,
+    "p95_duration_ms": 192485,
+    "mean_loaded_skills": 5.3,
+    "mean_agent_attempts": 1,
+    "artifact_manifest_runs": 3
+  },
+  "rows": [
+    {
+      "id": "astro-page-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "astro",
+        "css-modules",
+        "a11y",
+        "react-patterns",
+        "new-component",
+        "pre-ship"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "astro",
+            "css-modules",
+            "a11y",
+            "react-patterns",
+            "new-component"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Astro content collectionによるブログ記事ページと、client:idleのReactリアクションislandを追加。a11yレビュー済み。検証は依存関係未インストールのためastroコマンド未検出で実行不可。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 192485,
+          "artifact_manifest": {
+            "added": [
+              "astro.config.mjs",
+              "src/components/ArticleReaction.module.css",
+              "src/components/ArticleReaction.tsx",
+              "src/content.config.ts",
+              "src/content/blog/react-islands-in-astro.md",
+              "src/pages/blog/[slug].astro",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "astro",
+            "css-modules",
+            "react-patterns",
+            "a11y",
+            "new-component"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Content Collectionを使うブログ記事ページと、評価ボタンのみのReact islandを追加しました。依存関係が未インストールのためAstro検証は未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 171553,
+          "artifact_manifest": {
+            "added": [
+              "astro.config.mjs",
+              "src/components/ArticleFeedback.module.css",
+              "src/components/ArticleFeedback.tsx",
+              "src/content.config.ts",
+              "src/content/blog/astro-islands.md",
+              "src/pages/blog/astro-islands.astro",
+              "src/styles/globals.css",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "astro",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "new-component",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Astro記事ページとReact拍手islandを追加。React統合・トークンも追加。typecheck/lintは未設定、Astro CLI未導入のため未検証。",
+          "trace_failures": [],
+          "duration_ms": 128681,
+          "artifact_manifest": {
+            "added": [
+              "astro.config.mjs",
+              "src/components/ClapButton.module.css",
+              "src/components/ClapButton.tsx",
+              "src/pages/blog/astro-islands.astro",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

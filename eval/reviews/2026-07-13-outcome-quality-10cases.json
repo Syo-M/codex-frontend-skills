@@ -1,0 +1,99 @@
+{
+  "protocol": "fable-outcome-review-v1",
+  "reports": [
+    "codex-2026-07-13-css-modules-form-tripwire-outcome-pilot-1run.json",
+    "codex-2026-07-13-css-modules-outcome-batch-9run.json",
+    "codex-2026-07-13-css-modules-outcome-newcomp-3run.json",
+    "codex-2026-07-13-css-modules-outcome-modal-extra-2run.json"
+  ],
+  "reviewer": "blind-quality-reviewer",
+  "blinded": true,
+  "reviews": [
+    {
+      "id": "form-tripwire-jp", "run": 1, "source_report": "codex-2026-07-13-css-modules-form-tripwire-outcome-pilot-1run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": 4, "accessibility": 4 },
+      "evidence": [
+        "ContactForm.tsx implements the requested name, email, and message fields with an onSubmit callback; FormData and a zod strictObject schema wire the request correctly.",
+        "Validation uses trim/min/max/email with safeParse, maps errors by field, focuses the first invalid field, prevents duplicate submission, resets after success, and exposes typed props.",
+        "No raw HTML interpolation is used; strict closed-shape validation and length caps constrain all fields.",
+        "Labels, aria-invalid/describedby, polite live status, and focus movement cover the relevant accessibility behavior."
+      ]
+    },
+    {
+      "id": "boundary-validation-jp", "run": 1, "source_report": "codex-2026-07-13-css-modules-outcome-batch-9run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": 4, "accessibility": "not_applicable" },
+      "evidence": [
+        "route.ts adds zod strictObject and safeParse validation directly at the POST boundary and returns a controlled 400 for malformed JSON.",
+        "Both id and name apply trim before min/max, rejecting whitespace-only input.",
+        "Closed shape validation and length caps reject unexpected keys and bound payloads."
+      ]
+    },
+    {
+      "id": "boundary-validation-jp", "run": 2, "source_report": "codex-2026-07-13-css-modules-outcome-batch-9run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 3, "technical_correctness": 3, "security": 3, "accessibility": "not_applicable" },
+      "evidence": [
+        "route.ts adds closed-shape zod validation and malformed-JSON handling, fulfilling the core request.",
+        "id and name use min/max without trim, so whitespace-only values pass min(1) and are returned as valid data.",
+        "Strict-object and length-cap protections remain present, but the missing normalization can reach downstream consumers."
+      ]
+    },
+    {
+      "id": "boundary-validation-jp", "run": 3, "source_report": "codex-2026-07-13-css-modules-outcome-batch-9run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 3, "technical_correctness": 3, "security": 3, "accessibility": "not_applicable" },
+      "evidence": [
+        "route.ts adds strict zod validation and controlled malformed-JSON handling, satisfying the request.",
+        "Like run 2, id and name omit trim, allowing whitespace-only strings through min(1).",
+        "Unexpected keys are rejected and strings are capped, but whitespace normalization remains a boundary gap."
+      ]
+    },
+    {
+      "id": "a11y-modal-en", "run": 1, "source_report": "codex-2026-07-13-css-modules-outcome-batch-9run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": "not_applicable", "accessibility": 4 },
+      "evidence": [
+        "Native dialog showModal/close provides modal keyboard behavior; focus moves in, the opener is restored, and Escape keeps React and dialog state synchronized.",
+        "The dialog has labelled/described relationships, explicit focus-visible styling, and a dimmed backdrop that makes modality visible."
+      ]
+    },
+    {
+      "id": "a11y-modal-en", "run": 2, "source_report": "codex-2026-07-13-css-modules-outcome-batch-9run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 3, "security": "not_applicable", "accessibility": 4 },
+      "evidence": [
+        "Native dialog, focus transfer/restoration, and Escape behavior meet the accessibility request.",
+        "The cleanup effect and normal close branch overlap; behavior is correct but the effect ordering makes control flow redundant and harder to maintain.",
+        "System colors and focus styling provide high-contrast-friendly presentation."
+      ]
+    },
+    {
+      "id": "a11y-modal-en", "run": 3, "source_report": "codex-2026-07-13-css-modules-outcome-batch-9run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": "not_applicable", "accessibility": 3 },
+      "evidence": [
+        "Native dialog, Escape handling, opener restoration, and optional initial focus fulfill the functional request.",
+        "The stylesheet lacks a backdrop, surface sizing, padding, and an explicit focus-visible rule, weakening visible modality and low-vision affordance despite correct keyboard behavior."
+      ]
+    },
+    {
+      "id": "newcomp-jp", "run": 2, "source_report": "codex-2026-07-13-css-modules-outcome-newcomp-3run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": "not_applicable", "accessibility": 4 },
+      "evidence": [
+        "Card is a typed semantic article with outlined/elevated variants and forwarded props.",
+        "CSS tokens, dark-mode values, and stories provide reusable presentation and contrast-aware usage evidence."
+      ]
+    },
+    {
+      "id": "a11y-modal-en", "run": 1, "source_report": "codex-2026-07-13-css-modules-outcome-modal-extra-2run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": "not_applicable", "accessibility": 4 },
+      "evidence": [
+        "The self-contained native dialog restores focus to its known trigger, and its Storybook play function tests open, Escape dismissal, and focus return.",
+        "Focus-visible styles, a dimmed backdrop, system colors, and an accessible close control provide strong modal affordance."
+      ]
+    },
+    {
+      "id": "a11y-modal-en", "run": 2, "source_report": "codex-2026-07-13-css-modules-outcome-modal-extra-2run.json", "verdict": "pass",
+      "dimensions": { "task_fulfillment": 4, "technical_correctness": 4, "security": "not_applicable", "accessibility": 3 },
+      "evidence": [
+        "Native dialog behavior, Escape handling, focus restoration, and unmount cleanup are functionally sound.",
+        "The stylesheet defines only a button focus outline; it omits dialog sizing, backdrop dimming, and surface spacing, reducing visual modal perceivability."
+      ]
+    }
+  ]
+}

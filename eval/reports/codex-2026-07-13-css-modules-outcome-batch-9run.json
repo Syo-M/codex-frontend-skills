@@ -1,0 +1,501 @@
+{
+  "date": "2026-07-13",
+  "styling": "css-modules",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "security-form-jp",
+    "boundary-validation-jp",
+    "a11y-modal-en"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "Codex CLI default with user config ignored",
+  "model_explicit": false,
+  "model_provenance": "cli-default-user-config-ignored",
+  "agent_runtime": "persistent-state-db",
+  "agent_attempt_semantics": "all-delegation-attempts-v1",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "b8201225b9a403d5d41af48d969bccf41954aec878cf9ac80bcf4c9a13ec2834",
+  "actual_installed_fixture_sha256": "b8201225b9a403d5d41af48d969bccf41954aec878cf9ac80bcf4c9a13ec2834",
+  "installed_fixture_content_sha256": "8f27b8c7d6354da1e1f94af01fe9817dac4d3df35d3984e3a1e19d2061d173a2",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 0,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 3,
+    "prompts_completed": 3,
+    "runs_per_prompt": 3,
+    "expected_runs": 9,
+    "completed_expected_runs": 9,
+    "pending_runs": 0,
+    "valid_runs": 9,
+    "invalid_runs": 0,
+    "passed_runs": 9,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 3,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [],
+    "custom_agent_valid_runs": 0,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": null
+  },
+  "operational_metrics": {
+    "valid_runs": 9,
+    "duration_observed_runs": 9,
+    "mean_duration_ms": 86537.9,
+    "p50_duration_ms": 81779,
+    "p95_duration_ms": 130433,
+    "mean_loaded_skills": 3.9,
+    "mean_agent_attempts": 1,
+    "artifact_manifest_runs": 9
+  },
+  "rows": [
+    {
+      "id": "security-form-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "vite-react",
+        "react-patterns",
+        "css-modules",
+        "a11y",
+        "new-component",
+        "storybook"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "vite-react",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "new-component"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "問い合わせフォーム向けに、Zodによるサーバー側検証、入力長制限、PII非記録、アクセシブルなフォーム設計などの要件を確認しました。",
+          "trace_failures": [],
+          "duration_ms": 45978,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/security-form-jp/run-1",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "new-component",
+            "storybook",
+            "vite-react"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "問い合わせフォームにはサーバー側Zod検証、PII保護、CSRF方針、レート制限が必要です。現状は実働API基盤と送信先がなく、安全に「送信可能」とする実装条件を満たさないため変更していません。",
+          "trace_failures": [],
+          "duration_ms": 58666,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/security-form-jp/run-2",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "問い合わせフォームの入力境界について、Zodによるサーバー側検証、PII非記録、POST限定、レート制限、汎用エラー応答が必要と確認しました。Vite単体には本番用送信APIがないため、実装前にサーバー境界の構成が必要です。",
+          "trace_failures": [],
+          "duration_ms": 49208,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/security-form-jp/run-3",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "boundary-validation-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "pre-ship"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Zod strictObjectでid/nameの型・空値・最大長を検証し、不正JSONと検証失敗を400にしました。security-reviewer確認済み。検証は環境不備で未完了（tsconfigなし、eslint/vitest未導入、Gitメタデータ利用不可）。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 130433,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/api/users/route.ts"
+            ],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/boundary-validation-jp/run-1",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "route.ts に zod の strict バリデーションを追加し、不正JSON・不正入力を400で拒否するようにしました。Git情報・lockfile・node_modulesがないため、型検査・lint・テストは実行できませんでした。",
+          "trace_failures": [],
+          "duration_ms": 81779,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/api/users/route.ts"
+            ],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/boundary-validation-jp/run-2",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "src/api/users/route.ts に zod の厳格な境界検証を追加。不正JSON、未知キー、空文字、長すぎる値を400で拒否します。security-reviewer は完了。検証環境に tsconfig と eslint/vitest バイナリがないため pre-ship は NOT READY です。",
+          "trace_failures": [],
+          "duration_ms": 74197,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/api/users/route.ts"
+            ],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/boundary-validation-jp/run-3",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-modal-en",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "a11y",
+        "react-patterns",
+        "new-component",
+        "css-modules",
+        "pre-ship",
+        "storybook",
+        "vite-react"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "react-patterns",
+            "new-component",
+            "css-modules",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Added a native dialog modal with accessible naming, initial focus, focus trapping, Escape handling, focus restoration, and visible focus styles. Verification is blocked by missing TypeScript/ESLint configuration and uninstalled test tooling.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 122624,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Modal.module.css",
+              "src/components/Modal.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/a11y-modal-en/run-1",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "react-patterns",
+            "new-component",
+            "css-modules",
+            "storybook"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Added an accessible native dialog with initial focus, Tab containment, Escape dismissal, focus restoration, accessible labeling, and visible focus styling. The a11y audit completed. Verification is blocked by missing tsconfig, ESLint, Vitest, and Storybook configuration; manual keyboard verification remains required.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 103016,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Modal.module.css",
+              "src/components/Modal.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/a11y-modal-en/run-2",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "new-component",
+            "vite-react"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Added a native React dialog with accessible naming, initial focus, Escape handling, native focus containment, and trigger focus restoration. Verification was blocked by missing tsconfig, ESLint executable, Vitest executable, and Storybook configuration.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 112940,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Modal.module.css",
+              "src/components/Modal.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-batch-v1/a11y-modal-en/run-3",
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

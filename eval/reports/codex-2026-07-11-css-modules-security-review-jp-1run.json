@@ -1,0 +1,23 @@
+{
+  "date": "2026-07-11",
+  "styling": "css-modules",
+  "selection": [
+    "security-review-jp"
+  ],
+  "codex_version": "codex-cli 0.144.0-alpha.4",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "rows": [
+    {
+      "id": "security-review-jp",
+      "passed": 1,
+      "valid": 1,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "errors": []
+    }
+  ]
+}

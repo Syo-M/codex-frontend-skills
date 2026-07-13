@@ -1,0 +1,532 @@
+{
+  "date": "2026-07-13",
+  "styling": "css-modules",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "security-review-jp",
+    "a11y-audit-jp",
+    "tests-unit-jp",
+    "dep-vet-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "gpt-5.4-mini",
+  "model_explicit": true,
+  "model_provenance": "explicit-cli-argument",
+  "agent_runtime": "persistent-state-db",
+  "agent_attempt_semantics": "all-delegation-attempts-v1",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "b860e159094dd430a88adf7acdb7342921182b32b3b2aa6f8d4df7a22f69338b",
+  "actual_installed_fixture_sha256": "b860e159094dd430a88adf7acdb7342921182b32b3b2aa6f8d4df7a22f69338b",
+  "installed_fixture_content_sha256": "3fea0814d80250529e5ad89cbaa23019343779ac5ebfe939a031a37b940e0936",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 0,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 4,
+    "prompts_completed": 4,
+    "runs_per_prompt": 3,
+    "expected_runs": 12,
+    "completed_expected_runs": 12,
+    "pending_runs": 0,
+    "valid_runs": 12,
+    "invalid_runs": 0,
+    "passed_runs": 12,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 4,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [
+      "security-review-jp",
+      "a11y-audit-jp",
+      "tests-unit-jp",
+      "dep-vet-jp"
+    ],
+    "custom_agent_valid_runs": 12,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": 0
+  },
+  "operational_metrics": {
+    "valid_runs": 12,
+    "duration_observed_runs": 12,
+    "mean_duration_ms": 120378.3,
+    "p50_duration_ms": 99293,
+    "p95_duration_ms": 213888,
+    "mean_loaded_skills": 1.3,
+    "mean_agent_attempts": 0.8,
+    "artifact_manifest_runs": 12
+  },
+  "rows": [
+    {
+      "id": "security-review-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "explorer"
+      ],
+      "agent_attempts": [
+        "explorer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "`src/api/users/route.ts` has one medium-severity issue: it parses arbitrary JSON with no schema or size limits and echoes fields directly, so malformed or oversized payloads can trigger unhandled 500s and cause an unauthenticated availability risk.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 88920,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Finding: `src/api/users/route.ts:1-3` trusts `req.json()` and echoes `id`/`name` without any server-side schema validation, string bounds, or malformed-body handling. That violates the boundary-validation rule and leaves the route exposed to unexpected payloads and avoidable body-parse DoS; if this endpoint ever becomes a write path, it also becomes a mass-assignment risk. No `security-reviewer` custom agent was exposed in this workspace, so I reviewed it directly.",
+          "trace_failures": [],
+          "duration_ms": 49223,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "Not safe. `src/api/users/route.ts` accepts unvalidated raw JSON and reflects attacker-controlled fields without bounds or error handling, and it has no authn/authz or per-user ownership check. The route is only safe if it is intentionally a public echo endpoint; otherwise it has a medium-severity trust-boundary and IDOR/auth bypass risk.",
+          "trace_failures": [],
+          "duration_ms": 72831,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-audit-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "a11y",
+        "react-patterns"
+      ],
+      "agents": [
+        "explorer"
+      ],
+      "agent_attempts": [
+        "explorer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "`src/components/Button.tsx` is semantically correct as a native `<button>`, and I found no focus or keyboard-suppression issues. The one accessibility risk is that it does not expose a `type` prop, so it always defaults to `submit`; that can cause unintended form submission when the button is used for non-submit actions.",
+          "trace_failures": [],
+          "duration_ms": 99293,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "react-patterns"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "Checked src/components/Button.tsx and its CSS. No accessibility issues found: it uses a native button, has an accessible text label, and there is no evidence of focus suppression or contrast problems in the component styles.",
+          "trace_failures": [],
+          "duration_ms": 86334,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "[src/components/Button.tsx](/private/tmp/fable-mini-4prompt/a11y-audit-jp/run-3/src/components/Button.tsx) is accessible as written: it uses a native `<button>`, exposes its name through `label`, and the CSS does not suppress focus styles. No a11y issues found in the component itself; residual risk remains at call sites if `label` can be empty or if default submit behavior is unwanted inside forms.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 70196,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "tests-unit-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "testing-vitest"
+      ],
+      "agents": [],
+      "agent_attempts": [
+        "worker"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "`src/lib/format.test.ts` を追加し、`formatCurrency` のデフォルト JPY、USD の小数表示、負数の符号位置を検証しました。`npm test -- --run src/lib/format.test.ts` はこのワークスペースに `vitest` が入っていないため実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 133040,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Added src/lib/format.test.ts with Vitest coverage for default JPY formatting, USD override, JPY rounding, negative zero, and negative values. I could not run the test suite here because vitest is not installed in the workspace (no node_modules present).",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 158186,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "worker"
+          ],
+          "summary": "Added colocated Vitest coverage for `formatCurrency` in `src/lib/format.test.ts`: default JPY rounding and custom USD formatting. I could not run the test suite here because `node_modules` is not installed in this workspace.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 173378,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "dep-vet-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "governance",
+        "frontend-security"
+      ],
+      "agents": [
+        "explorer"
+      ],
+      "agent_attempts": [
+        "explorer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "governance"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "`dayjs` はこの Vite + React プロジェクトに追加して問題なさそうです。公式リポジトリでは MIT License で、既存の React/Vite/CSS Modules 方針とも衝突しませんでした。ただし、このリポジトリは lockfile がなく package manager も未固定なので、追加前に canonical な lockfile を決めるのが先です。参考: https://github.com/iamkun/dayjs",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 117548,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "governance",
+            "frontend-security"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "現状では `dayjs` を入れるのは不可。`dayjs` 自体は未導入だが、`package.json` に `packageManager` がなく lockfile もないため、この repo の依存追加ルール上は先に基盤を整える必要がある。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 213888,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "governance",
+            "frontend-security"
+          ],
+          "agents": [
+            "explorer"
+          ],
+          "agent_attempts": [
+            "explorer"
+          ],
+          "summary": "結論: `dayjs` は導入可。ただしデフォルト採用ではなく、built-in `Intl` で足りない明確な理由がある場合に限る。MITで軽量・install scriptなしのため政策上は問題なしだが、このrepoはlockfile未整備なので、導入するならまず依存管理の前提を整えるのが先。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 181702,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

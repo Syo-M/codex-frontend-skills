@@ -1,0 +1,34 @@
+{
+  "name": "fable-frontend",
+  "version": "1.0.0",
+  "description": "Codex-native frontend workflows for React, Next.js, Vite, Astro, accessibility, security, and testing.",
+  "author": {
+    "name": "Syo-M",
+    "url": "https://github.com/Syo-M"
+  },
+  "repository": "https://github.com/Syo-M/codex-frontend-skills",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "react",
+    "nextjs",
+    "astro",
+    "security",
+    "a11y",
+    "testing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fable Frontend Rules",
+    "shortDescription": "Frontend implementation, review, and testing workflows",
+    "longDescription": "Reusable Codex skills for frontend architecture, implementation, accessibility, security, testing, and pre-ship verification.",
+    "developerName": "Syo-M",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Build this frontend change using the relevant Fable skills.",
+      "Review this frontend change for security and accessibility.",
+      "Run the Fable pre-ship verification workflow."
+    ]
+  }
+}

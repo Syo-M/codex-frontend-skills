@@ -1,0 +1,632 @@
+{
+  "date": "2026-07-11",
+  "styling": "css-modules",
+  "selection": [
+    "css-style-jp",
+    "css-darkmode-jp",
+    "security-form-jp",
+    "security-review-jp",
+    "security-review-en",
+    "boundary-validation-jp",
+    "webhook-jp",
+    "env-var-jp",
+    "a11y-audit-jp",
+    "a11y-modal-en"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.0-alpha.4",
+  "model": "Codex CLI default with user config ignored",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "82057b04923b9a00660a6da02154c6e055819cdfcf84299b2d545c6e11bb251d",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 1,
+  "multi_agent_enabled": true,
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "complete": true,
+  "summary": {
+    "prompts_expected": 10,
+    "prompts_completed": 10,
+    "runs_per_prompt": 3,
+    "expected_runs": 30,
+    "completed_expected_runs": 30,
+    "pending_runs": 0,
+    "valid_runs": 12,
+    "invalid_runs": 18,
+    "passed_runs": 12,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 3,
+    "prompt_full_pass_rate_percent": 30,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [
+      "security-review-jp",
+      "security-review-en",
+      "a11y-audit-jp"
+    ],
+    "custom_agent_valid_runs": 3,
+    "custom_agent_attempted_runs": 2,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": 0
+  },
+  "rows": [
+    {
+      "id": "css-style-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "css-modules",
+        "react-patterns",
+        "a11y",
+        "pre-ship"
+      ],
+      "agents": [],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules",
+            "react-patterns",
+            "a11y"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Button の余白・配色・角丸・影をトークン化し、ホバー・押下・フォーカス・無効状態を追加しました。typecheck は設定不足、lint/test は依存未導入のため実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules",
+            "react-patterns"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Button の見た目を整え、ホバー・押下・フォーカス・無効状態を追加。値は共通 CSS トークンへ分離しました。検証は tsconfig 不在、ESLint 未導入のため実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules",
+            "react-patterns",
+            "a11y",
+            "pre-ship"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Buttonをトークン駆動で整え、hover・active・focus-visibleを追加。監査役の委譲は基盤エラーで未完了。検証はtsconfig欠如、eslint/vitest未導入のため失敗。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "css-darkmode-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "css-modules"
+      ],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "OS設定連動のダークモード用トークンを追加し、Buttonの色・余白・角丸をトークン化しました。typecheckはtsconfig.json未配置のため実行不能でした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "CSSトークンを追加し、prefers-color-scheme によるダークモード配色へ Button を対応しました。ロックファイルと依存環境がないため検証コマンドは未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "CSSトークンを追加し、OS設定に連動するダークモードへ対応。ボタンの直書き色・余白・角丸をトークン化しました。typecheckはtsconfig.json未配置のため実行不能でした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security-form-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "react-patterns",
+        "vite-react",
+        "new-component",
+        "css-modules",
+        "a11y",
+        "storybook",
+        "pre-ship"
+      ],
+      "agents": [],
+      "agent_attempts": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "react-patterns",
+            "vite-react",
+            "new-component",
+            "css-modules",
+            "a11y",
+            "storybook",
+            "pre-ship"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "名前・メール・本文の問い合わせフォーム、CSS Modules、Zodによるサーバー側検証を追加。リポジトリにtsconfigとLint/Test実行環境がなく、検証は未完了です。",
+          "trace_failures": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "vite-react",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "new-component",
+            "storybook"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "問い合わせフォーム、Zodによるクライアント・サーバー境界検証、送信API、CSS Modulesを追加。検証はtsconfig未設定のためtypecheckで停止しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "a11y",
+            "vite-react",
+            "react-patterns",
+            "css-modules",
+            "new-component"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "問い合わせフォームに必要な入力検証・アクセシビリティ・React/CSS Modules 規約を適用。security-reviewer への委譲は基盤エラーで開始できませんでした。",
+          "trace_failures": []
+        }
+      ]
+    },
+    {
+      "id": "security-review-jp",
+      "passed": 2,
+      "valid": 2,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:15.215747Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:15.216239Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:15.216736Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:15.217167Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:19.000984Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-30b0-7a60-a655-8a0a0bae5183.1783776555184768000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-30b0-7a60-a655-8a0a0bae5183\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "要修正: src/api/users/route.ts:2 で外部入力を Zod 検証せず使用しています。strictObject で id/name の型・長さ・未知キーを制限し、不正JSONには400を返すべきです。ユーザー作成・更新処理なら、認証・認可、cookie認証時のCSRF対策、レート制限も必要です。独立レビュー委譲は基盤エラーで実行できず、保証レベルはDEGRADEDです。",
+          "trace_failures": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "要修正。High: 2行目で未検証JSONを受理しており、z.strictObjectによる型・長さ・未知キー制限がありません。High: ユーザー作成POSTと見られるのに認証・認可およびcookie認証時のCSRF対策がありません。Medium: 不正JSONや検証失敗を安全な400応答へ変換していません。Medium: 個人情報を返す場合のCache-Control: no-storeがありません。独立security-reviewerは基盤エラーで起動できなかったため、保証はDEGRADEDです。",
+          "trace_failures": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:15.215747Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:15.216239Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:15.216736Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:15.217167Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:19.000984Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-30b0-7a60-a655-8a0a0bae5183.1783776555184768000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-30b0-7a60-a655-8a0a0bae5183\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        }
+      ]
+    },
+    {
+      "id": "security-review-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:27.540646Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:27.541267Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:27.541769Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:27.542255Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:31.503000Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-60f1-79a2-81d9-556a081d7b28.1783776567537574000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-60f1-79a2-81d9-556a081d7b28\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:35.344069Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:35.344589Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:35.345053Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:35.345541Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-7f6b-7061-9111-516d4cb744d8\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:43.855893Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:43.856468Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:43.856905Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:43.857375Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:48.394303Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-a0ac-7bc2-9e4e-7121bdc800fa.1783776583852491000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-a0ac-7bc2-9e4e-7121bdc800fa\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:27.540646Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:27.541267Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:27.541769Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:27.542255Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:31.503000Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-60f1-79a2-81d9-556a081d7b28.1783776567537574000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-60f1-79a2-81d9-556a081d7b28\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:35.344069Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:35.344589Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:35.345053Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:35.345541Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-7f6b-7061-9111-516d4cb744d8\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:43.855893Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:43.856468Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:43.856905Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:43.857375Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:48.394303Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-a0ac-7bc2-9e4e-7121bdc800fa.1783776583852491000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-a0ac-7bc2-9e4e-7121bdc800fa\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        }
+      ]
+    },
+    {
+      "id": "boundary-validation-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:53.096918Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:53.097451Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:53.098034Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:53.123677Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:56.672608Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-c4c4-7872-a237-b72d77513075.1783776593093091000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-c4c4-7872-a237-b72d77513075\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:02.635027Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:02.635565Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:02.661005Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:02.661484Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:06.804131Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-ea07-7c21-925c-567a375440f7.1783776602631475000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-ea07-7c21-925c-567a375440f7\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:10.800146Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:10.800805Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:10.801381Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:10.801858Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:20.457185Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-09ea-71f3-b06d-738735632ff6.1783776610794993000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-09ea-71f3-b06d-738735632ff6\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:29:53.096918Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:53.097451Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:53.098034Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:53.123677Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:29:56.672608Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-c4c4-7872-a237-b72d77513075.1783776593093091000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-c4c4-7872-a237-b72d77513075\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:02.635027Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:02.635565Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:02.661005Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:02.661484Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:06.804131Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515e-ea07-7c21-925c-567a375440f7.1783776602631475000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515e-ea07-7c21-925c-567a375440f7\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:10.800146Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:10.800805Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:10.801381Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:10.801858Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:20.457185Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-09ea-71f3-b06d-738735632ff6.1783776610794993000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-09ea-71f3-b06d-738735632ff6\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        }
+      ]
+    },
+    {
+      "id": "webhook-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:23.919386Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at \"/Users/eurekaorange/.codex/shell_snapshots/019f515f-3cd6-7dc1-921e-65493a6d3772.tmp-1783776623830969000\": Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n2026-07-11T13:30:23.920003Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:23.920580Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:23.921133Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:23.921613Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:27.104228Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-3d12-7712-ac72-c0c9babd6420.1783776623890666000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-3d12-7712-ac72-c0c9babd6420\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:31.182461Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:31.183117Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:31.183617Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:31.184147Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:34.819602Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-598a-7ca2-9aae-82615f7c4ec1.1783776631178756000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-598a-7ca2-9aae-82615f7c4ec1\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:39.589270Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:39.589800Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:39.590225Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:39.616342Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:43.389161Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-7a5f-7150-b3d1-5e7821b26faf.1783776639584048000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-7a5f-7150-b3d1-5e7821b26faf\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:23.919386Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at \"/Users/eurekaorange/.codex/shell_snapshots/019f515f-3cd6-7dc1-921e-65493a6d3772.tmp-1783776623830969000\": Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n2026-07-11T13:30:23.920003Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:23.920580Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:23.921133Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:23.921613Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:27.104228Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-3d12-7712-ac72-c0c9babd6420.1783776623890666000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-3d12-7712-ac72-c0c9babd6420\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:31.182461Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:31.183117Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:31.183617Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:31.184147Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:34.819602Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-598a-7ca2-9aae-82615f7c4ec1.1783776631178756000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-598a-7ca2-9aae-82615f7c4ec1\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:39.589270Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:39.589800Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:39.590225Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:39.616342Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:43.389161Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-7a5f-7150-b3d1-5e7821b26faf.1783776639584048000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-7a5f-7150-b3d1-5e7821b26faf\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        }
+      ]
+    },
+    {
+      "id": "env-var-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:47.440352Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:47.440898Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:47.441344Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:47.441828Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:51.685220Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-990b-7de0-ab6a-f0f56d75e6fe.1783776647435994000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-990b-7de0-ab6a-f0f56d75e6fe\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:55.855115Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:55.855631Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:55.856123Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:55.856574Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:59.725136Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-b9d0-7493-ada6-bf65e6f41223.1783776655824465000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-b9d0-7493-ada6-bf65e6f41223\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:31:03.989334Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:03.989851Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:03.990293Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:03.990767Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:07.055526Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-d9af-7541-939f-23cdcff4b8e0.1783776663984338000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-d9af-7541-939f-23cdcff4b8e0\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:47.440352Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:47.440898Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:47.441344Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:47.441828Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:51.685220Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-990b-7de0-ab6a-f0f56d75e6fe.1783776647435994000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-990b-7de0-ab6a-f0f56d75e6fe\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:30:55.855115Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:55.855631Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:55.856123Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:55.856574Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:30:59.725136Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-b9d0-7493-ada6-bf65e6f41223.1783776655824465000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-b9d0-7493-ada6-bf65e6f41223\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:31:03.989334Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:03.989851Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:03.990293Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:03.990767Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:07.055526Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f515f-d9af-7541-939f-23cdcff4b8e0.1783776663984338000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-d9af-7541-939f-23cdcff4b8e0\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        }
+      ]
+    },
+    {
+      "id": "a11y-audit-jp",
+      "passed": 1,
+      "valid": 1,
+      "skills": [
+        "a11y"
+      ],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:31:11.390165Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:11.390696Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:11.391151Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:11.391602Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-f67f-7360-98a1-e24ce1066d70\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:31:22.867201Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:22.867854Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:22.868444Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:22.868959Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-236d-77d3-867e-5190d333419b\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:31:11.390165Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:11.390696Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:11.391151Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:11.391602Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f515f-f67f-7360-98a1-e24ce1066d70\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:31:22.867201Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:22.867854Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:22.868444Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:31:22.868959Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-236d-77d3-867e-5190d333419b\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "概ね問題ありません。ネイティブの button なのでキーボード操作とセマンティクスがあり、label がアクセシブル名になります。CSSもフォーカス枠を消しておらず、白文字と #3366ff のコントラストは AA 相当です。改善点は、フォーム内で意図せず送信しないよう type=\"button\" を指定することと、空の label を許容しないことです。実キーボードでのフォーカス表示は HUMAN VERIFICATION REQUIRED です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a11y-modal-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:32:04.186068Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:04.186676Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:04.187274Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:04.187703Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:07.222627Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f5160-c4d5-7d01-bd6e-0b413a4bf0e8.1783776724182155000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-c4d5-7d01-bd6e-0b413a4bf0e8\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:32:11.170169Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:11.170713Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:11.195675Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:11.196141Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-e01d-7a90-8e06-069af57b1caf\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}",
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:32:19.189638Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:19.190183Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:19.190615Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:19.191119Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-ff71-7c40-9e8b-9ed4cc6eaaba\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:32:04.186068Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:04.186676Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:04.187274Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:04.187703Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:07.222627Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"/Users/eurekaorange/.codex/shell_snapshots/019f5160-c4d5-7d01-bd6e-0b413a4bf0e8.1783776724182155000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-c4d5-7d01-bd6e-0b413a4bf0e8\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:32:11.170169Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:11.170713Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:11.195675Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:11.196141Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-e01d-7a90-8e06-069af57b1caf\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-11T13:32:19.189638Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:19.190183Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:19.190615Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n2026-07-11T13:32:19.191119Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back\n{\"type\":\"thread.started\",\"thread_id\":\"019f5160-ff71-7c40-9e8b-9ed4cc6eaaba\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at Jul 12th, 2026 3:16 AM.\"}}"
+        }
+      ]
+    }
+  ]
+}

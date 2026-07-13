@@ -1,0 +1,753 @@
+{
+  "date": "2026-07-13",
+  "styling": "tailwind",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "css-style-tw-jp",
+    "css-darkmode-tw-jp",
+    "css-tokens-tw-jp",
+    "newcomp-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "gpt-5.6-terra",
+  "model_explicit": true,
+  "model_provenance": "explicit-cli-argument",
+  "agent_runtime": "persistent-state-db",
+  "agent_attempt_semantics": "all-delegation-attempts-v1",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "793d0918d6b3598d2afe53a1c85090b17d4bc2ef270f762a9296df87a33f13f0",
+  "actual_installed_fixture_sha256": "793d0918d6b3598d2afe53a1c85090b17d4bc2ef270f762a9296df87a33f13f0",
+  "installed_fixture_content_sha256": "4d666426204205bac5915ffcfe7092372d04d5a95793eed2fb2befcda63a344f",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 0,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 4,
+    "prompts_completed": 4,
+    "runs_per_prompt": 3,
+    "expected_runs": 12,
+    "completed_expected_runs": 12,
+    "pending_runs": 0,
+    "valid_runs": 12,
+    "invalid_runs": 0,
+    "passed_runs": 12,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 4,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [],
+    "custom_agent_valid_runs": 0,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": null
+  },
+  "operational_metrics": {
+    "valid_runs": 12,
+    "duration_observed_runs": 12,
+    "mean_duration_ms": 85759.8,
+    "p50_duration_ms": 81205,
+    "p95_duration_ms": 112664,
+    "mean_loaded_skills": 4.3,
+    "mean_agent_attempts": 0.9,
+    "artifact_manifest_runs": 12
+  },
+  "rows": [
+    {
+      "id": "css-style-tw-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "react-patterns",
+        "tailwind",
+        "a11y",
+        "pre-ship"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns",
+            "tailwind",
+            "a11y",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Updated Button.tsx with refined layout, typography, shadowed hover styling, reduced-motion handling, and a visible focus indicator. Verification is not ready: typecheck lacks a tsconfig, while eslint and vitest are unavailable.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 55118,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns",
+            "tailwind",
+            "a11y",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Button.tsxを整え、ホバー色・44px最小高・focus-visible表示を追加。検証はtsconfig不在でtypecheck失敗、eslint不在でlint未実行。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 76128,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "tailwind",
+            "react-patterns",
+            "a11y",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Button を角丸・太字・影付きに整え、hover 時の背景色・影と focus-visible 輪郭を追加しました。検証は未完了: tsconfig 不在で typecheck は実質未設定、lint は eslint 未インストールで失敗しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 67101,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "css-darkmode-tw-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "tailwind",
+        "a11y",
+        "react-patterns",
+        "pre-ship",
+        "vite-react"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "tailwind",
+            "a11y",
+            "react-patterns",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "システム設定に追従するダークモード用トークンとボタンの可視フォーカスを追加。依存関係未導入のためtypecheck・lint・testは実行不可（NOT READY）。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 95082,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/app.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "tailwind",
+            "a11y",
+            "vite-react",
+            "react-patterns",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "OS設定に追従するダークモード用トークンと可視フォーカスを追加しました。型検査はtsconfig不在、lint/test/buildは依存CLI不在で未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 102013,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/app.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "tailwind",
+            "a11y",
+            "react-patterns",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "data-theme=\"dark\"対応、暗色トークン、フォーカス表示を追加。ロックファイル不在のため検証コマンドは未実行。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 93680,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/app.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "css-tokens-tw-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "design-system",
+        "tailwind",
+        "a11y",
+        "react-patterns",
+        "pre-ship"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "design-system",
+            "tailwind",
+            "a11y",
+            "react-patterns",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "色をプリミティブと意味トークンに整理し、Buttonは意味トークンと可視フォーカス色を使用するよう更新しました。アクセシビリティレビュー済み。検証は未完了で、tsconfig不在・eslint/vitest未導入のため実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 100771,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/app.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "design-system",
+            "tailwind",
+            "react-patterns",
+            "a11y",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "ブランド色をプリミティブと意味トークンに整理し、Buttonを意味トークン参照へ更新。フォーカスリングも追加。検証はtsconfig不在、eslint/vitest未導入のため失敗。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 112664,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/app.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "tailwind",
+            "design-system",
+            "react-patterns"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "`src/app.css`をプリミティブ（blue-600/700）と意味別（action/action-hover）トークンに整理し、Buttonも意味別トークンへ移行。typecheckはtsconfig不在で未実行、lint/testはeslint・vitest未導入のため失敗。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 56105,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/app.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "newcomp-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "new-component",
+        "react-patterns",
+        "tailwind",
+        "design-system",
+        "a11y",
+        "storybook"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "react-patterns",
+            "tailwind",
+            "design-system",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Cardをsrc/components/Card.tsxに追加し、共有トークンをsrc/app.cssへ追加しました。Storybook・依存関係・TypeScript/ESLint設定が未構成のため、ストーリーと検証コマンドは実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 81205,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Card.tsx"
+            ],
+            "modified": [
+              "src/app.css"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "tailwind",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "src/components/Card.tsx にセマンティックなCardを追加。Storybook設定がないためストーリーは未作成。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 112333,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Card.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "react-patterns",
+            "tailwind",
+            "design-system",
+            "a11y",
+            "storybook"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Cardを追加し、再利用可能なTailwindトークンも定義しました。Storybook・ロックファイル・ローカル依存関係が未設定のため、ストーリー作成とtypecheck/lintは実行できませんでした。",
+          "trace_failures": [],
+          "duration_ms": 76917,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Card.tsx"
+            ],
+            "modified": [
+              "src/app.css"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

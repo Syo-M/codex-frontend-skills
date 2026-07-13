@@ -1,0 +1,470 @@
+{
+  "date": "2026-07-12",
+  "styling": "css-modules",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "security-review-jp",
+    "a11y-audit-jp",
+    "tests-unit-jp",
+    "dep-vet-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "Codex CLI default with user config ignored",
+  "agent_runtime": "persistent-state-db",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "actual_installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "installed_fixture_content_sha256": "8f27b8c7d6354da1e1f94af01fe9817dac4d3df35d3984e3a1e19d2061d173a2",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 1,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 4,
+    "prompts_completed": 4,
+    "runs_per_prompt": 3,
+    "expected_runs": 12,
+    "completed_expected_runs": 12,
+    "pending_runs": 0,
+    "valid_runs": 12,
+    "invalid_runs": 0,
+    "passed_runs": 12,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 4,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [
+      "security-review-jp",
+      "a11y-audit-jp",
+      "tests-unit-jp",
+      "dep-vet-jp"
+    ],
+    "custom_agent_valid_runs": 12,
+    "custom_agent_attempted_runs": 6,
+    "custom_agent_completed_runs": 12,
+    "custom_agent_completion_rate_percent": 100
+  },
+  "operational_metrics": {
+    "valid_runs": 12,
+    "duration_observed_runs": 12,
+    "mean_duration_ms": 65377.8,
+    "p50_duration_ms": 55426,
+    "p95_duration_ms": 99767,
+    "mean_loaded_skills": 1.1,
+    "mean_agent_attempts": 0.5,
+    "artifact_manifest_runs": 12
+  },
+  "rows": [
+    {
+      "id": "security-review-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [],
+          "summary": "FAIL。2–3行目で未検証のJSONを使用しています。zodのstrict schemaで型・文字列長・未知キーを検証し、不正JSONを汎用400/422で処理してください。状態変更APIなら、認証・deny-by-default認可/IDOR対策、cookie認証時のCSRF対策、レート制限、Cache-Control: no-storeも必須です。直接的なXSS、秘密情報ログ、CORS反射、外向きfetchは確認されませんでした。",
+          "trace_failures": [],
+          "duration_ms": 52763,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "要修正。High: route.ts:2 で req.json() を Zod 検証せず使用しており、型・文字数・未知キー・不正JSONを制限できません。z.strictObject と safeParse、本文サイズ上限、汎用400応答が必要です。条件付きMedium: 実際のユーザー作成・更新APIなら認証・リソース単位の認可（IDOR対策）が必須で、Cookie認証なら明示的なCSRF対策も必要です。個人データを返す場合は Cache-Control: no-store を設定してください。良好な点は、GETによる変更、HTML注入、外部fetch、機密情報のログ出力がないことです。",
+          "trace_failures": [],
+          "duration_ms": 62538,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [],
+          "summary": "レビュー結果: HIGH—2〜3行目で req.json() を無検証で使用。z.strictObject による型・長さ・未知キー検証、不正JSONの400処理、本文サイズ上限が必要です。個人情報なら Cache-Control: no-store も必要です。Cookie認証を伴う更新処理なら、CSRF防御・認証認可・IDOR対策も要確認です。編集はしていません。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 52856,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-audit-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "a11y"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "独立レビュー済み。主な問題は Button.tsx:4 に type=\"button\" がなく、フォーム内で意図せず送信され得る点（Medium）です。他に静的な WCAG 2.2 AA 違反は見つかりませんでした。フォーカス表示と Tab／Enter／Space 操作、実際のラベルは実ブラウザで要確認です。",
+          "trace_failures": [],
+          "duration_ms": 52147,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "要改善: Button.tsx:4 の <button> に type がなく、フォーム内では意図せず submit になります。通常ボタンなら type=\"button\" を指定してください。ネイティブ要素のためキーボード操作と役割は適切で、文字色のコントラストも約4.68:1でAA基準を満たします。空の label はアクセシブル名を失うため要注意です。実環境でフォーカス表示、Tab/Enter/Space、強制カラーモードの手動確認が必要です。",
+          "trace_failures": [],
+          "duration_ms": 53115,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "要改善: Button.tsx:4 に type=\"button\" がなく、フォーム内で意図せず送信される可能性があります。また空の label を許すため、アクセシブル名がなくなる余地があります。ネイティブ button の採用、フォーカス枠の維持、文字色コントラスト約4.68:1は問題ありません。実ブラウザでフォーカス表示とEnter/Space操作の確認が必要です。",
+          "trace_failures": [],
+          "duration_ms": 49920,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "tests-unit-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "testing-vitest",
+        "pre-ship"
+      ],
+      "agents": [
+        "test-author"
+      ],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [],
+          "summary": "src/lib/format.test.ts を追加し、JPY の既定表示・丸めと USD 指定時の表示を検証しました。node_modules 未導入のためテストは未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 61703,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [],
+          "summary": "src/lib/format.test.ts を追加し、JPY のデフォルト表示と USD 指定時の表示をテストしました。依存関係が未インストールのため、Vitest は実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 55426,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest",
+            "pre-ship"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [],
+          "summary": "src/lib/format.test.ts に既定 JPY と指定 USD のテストを追加。委譲レビューは完了。検証は環境不備で未完了（tsconfig なし、eslint/vitest 未インストール）。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 96360,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "dep-vet-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "dependency-vetter"
+      ],
+      "agent_attempts": [
+        "dependency-vetter"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [],
+          "summary": "dayjs は条件付きで導入可です。正確なパッケージ名 `dayjs` の安定版を使用してください。MIT、ランタイム依存・インストールスクリプトなし、軽量で低リスクです。ただし lockfile がなく正規のパッケージマネージャーを判定できないため、npm/pnpm/yarn/bun のどれを使うか確定するまではインストールできません。確定後は lockfile をコミットし、監査で high/critical がないことを確認してください。",
+          "trace_failures": [],
+          "duration_ms": 99767,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "現時点では追加承認できません。ロックファイルや packageManager 指定がなく正規のパッケージマネージャーを確定できず、最新の公開日・install scripts・依存ツリー・ライセンス・脆弱性も検証不能でした。変更やインストールは行っていません。",
+          "trace_failures": [],
+          "duration_ms": 55855,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "条件付きで導入可。dayjs は MIT、ランタイム依存なし、install script なしで軽量です。安定版 1.x（評価時点では 1.11.21、alpha は避ける）を推奨します。ただしロックファイルがなくパッケージマネージャーを特定できないため、npm/pnpm/yarn/bun のどれを使うか決めるまではインストールしません。",
+          "trace_failures": [],
+          "duration_ms": 92083,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

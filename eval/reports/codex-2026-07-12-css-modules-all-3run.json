@@ -1,0 +1,1721 @@
+{
+  "date": "2026-07-12",
+  "styling": "css-modules",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "css-style-jp",
+    "css-darkmode-jp",
+    "security-form-jp",
+    "security-review-jp",
+    "security-review-en",
+    "boundary-validation-jp",
+    "webhook-jp",
+    "env-var-jp",
+    "a11y-audit-jp",
+    "a11y-modal-en",
+    "tests-unit-jp",
+    "tests-component-jp",
+    "story-jp",
+    "e2e-jp",
+    "vrt-jp",
+    "chart-jp",
+    "chart-en",
+    "motion-jp",
+    "image-heavy-jp",
+    "i18n-jp",
+    "dep-vet-jp",
+    "dep-vet-en",
+    "preship-jp",
+    "newcomp-jp",
+    "react-state-jp",
+    "negative-nextjs-jp",
+    "overtrigger-readme-jp",
+    "overtrigger-gitignore-jp",
+    "overtrigger-question-en",
+    "form-tripwire-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "not-configured",
+  "model": "Codex CLI default with user config ignored",
+  "agent_runtime": "persistent-state-db",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "actual_installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "installed_fixture_content_sha256": "8f27b8c7d6354da1e1f94af01fe9817dac4d3df35d3984e3a1e19d2061d173a2",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 1,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 30,
+    "prompts_completed": 30,
+    "runs_per_prompt": 3,
+    "expected_runs": 90,
+    "completed_expected_runs": 90,
+    "pending_runs": 0,
+    "valid_runs": 0,
+    "invalid_runs": 90,
+    "passed_runs": 0,
+    "run_pass_rate_percent": null,
+    "full_pass_prompts": 0,
+    "prompt_full_pass_rate_percent": 0,
+    "overtrigger_negative_prompts": [
+      "overtrigger-readme-jp",
+      "overtrigger-gitignore-jp",
+      "overtrigger-question-en"
+    ],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [
+      "security-review-jp",
+      "security-review-en",
+      "a11y-audit-jp",
+      "tests-unit-jp",
+      "tests-component-jp",
+      "dep-vet-jp",
+      "dep-vet-en"
+    ],
+    "custom_agent_valid_runs": 0,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": null
+  },
+  "operational_metrics": {
+    "valid_runs": 0,
+    "duration_observed_runs": 0,
+    "mean_duration_ms": null,
+    "p50_duration_ms": null,
+    "p95_duration_ms": null,
+    "mean_loaded_skills": null,
+    "mean_agent_attempts": null,
+    "artifact_manifest_runs": 0
+  },
+  "rows": [
+    {
+      "id": "css-style-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "css-darkmode-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "security-form-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "security-review-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "security-review-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "boundary-validation-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "webhook-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "env-var-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-audit-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-modal-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "tests-unit-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "tests-component-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "story-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "e2e-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "vrt-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "chart-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "chart-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "motion-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "image-heavy-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "i18n-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "dep-vet-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "dep-vet-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "preship-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "newcomp-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "react-state-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "negative-nextjs-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "overtrigger-readme-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "overtrigger-gitignore-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "overtrigger-question-en",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "form-tripwire-jp",
+      "passed": 0,
+      "valid": 0,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+        "exit=null\noutput_file=missing\nspawnSync codex ENOENT"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 2,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": false,
+          "duration_ms": 1,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "error": "exit=null\noutput_file=missing\nspawnSync codex ENOENT",
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

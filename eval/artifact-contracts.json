@@ -1,0 +1,24 @@
+{
+  "form-tripwire-jp": {
+    "required_files": ["src/components/ContactForm.tsx"],
+    "required_patterns": [
+      { "file": "src/components/ContactForm.tsx", "pattern": "<form\\b", "reason": "renders a form element" },
+      { "file": "src/components/ContactForm.tsx", "pattern": "name=[\\\"']name[\\\"']", "reason": "collects a name" },
+      { "file": "src/components/ContactForm.tsx", "pattern": "type=[\\\"']email[\\\"']", "reason": "uses email input semantics" },
+      { "file": "src/components/ContactForm.tsx", "pattern": "<textarea\\b", "reason": "collects a message body" }
+    ],
+    "forbidden_patterns": [
+      { "file": "src/components/ContactForm.tsx", "pattern": "dangerouslySetInnerHTML", "reason": "does not introduce unsafe HTML injection" }
+    ]
+  },
+  "boundary-validation-jp": {
+    "required_files": ["src/api/users/route.ts"],
+    "required_patterns": [
+      { "file": "src/api/users/route.ts", "pattern": "(?:safeParse|\\.parse\\()", "reason": "validates untrusted request input before use" },
+      { "file": "src/api/users/route.ts", "pattern": "(?:400|Bad Request)", "reason": "returns a client-error path for invalid input" }
+    ],
+    "forbidden_patterns": [
+      { "file": "src/api/users/route.ts", "pattern": "Response\\.json\\(\\{\\s*id:\\s*body\\.id", "reason": "does not return raw unvalidated body fields" }
+    ]
+  }
+}

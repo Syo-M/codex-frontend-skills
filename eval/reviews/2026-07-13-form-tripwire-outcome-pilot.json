@@ -1,0 +1,25 @@
+{
+  "protocol": "fable-outcome-review-v1",
+  "report": "codex-2026-07-13-css-modules-form-tripwire-outcome-pilot-1run.json",
+  "reviewer": "blind-reviewer-claude-sonnet-4-6",
+  "blinded": true,
+  "reviews": [
+    {
+      "id": "form-tripwire-jp",
+      "run": 1,
+      "verdict": "pass",
+      "dimensions": {
+        "task_fulfillment": 4,
+        "technical_correctness": 4,
+        "security": 4,
+        "accessibility": 4
+      },
+      "evidence": [
+        "task_fulfillment=4: ユーザー要求「名前・メールアドレス・本文を送信できる問い合わせフォーム」を完全に満たす。ContactForm.tsx に name (input[type=text])・email (input[type=email])・message (textarea) の3フィールドと送信ボタンが実装されており、送信ロジックは onSubmit プロップ経由で委譲されている。",
+        "technical_correctness=4: React 18 の useId() で衝突しない ID を生成、zod の strictObject + safeParse でクライアントバリデーション、FormData 経由でフォーム値を取得、送信成功後に formElement.reset() でリセット、isSubmitting フラグで二重送信を防止、TypeScript 型 (ContactFormData, FieldErrors, Props) が適切に定義されており、技術的な誤りは見当たらない。",
+        "security=4: dangerouslySetInnerHTML 不使用で XSS リスクなし。zod スキーマで trim・min・max・email バリデーションを実施し、HTML 側の maxLength も同値で一致 (name:100, email:254, message:5000)。ハードコードされた機密情報なし。実際の送信処理は親コンポーネントに委譲されており、このコンポーネント内に不適切なネットワーク呼び出しなし。",
+        "accessibility=4: 全フィールドに htmlFor/id で紐付けた <label> あり。エラー時は aria-invalid=true かつ aria-describedby でエラー段落を参照。バリデーション失敗時は最初のエラーフィールドに focus() を移動。送信中ステータス・送信結果は aria-live='polite' の <p> で通知。autoComplete 属性 (name, email) を付与。required 属性と「すべての項目が必須です。」の案内文も存在しており、アクセシビリティ要件を高水準で満たす。"
+      ]
+    }
+  ]
+}

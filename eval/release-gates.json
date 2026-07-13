@@ -1,0 +1,20 @@
+{
+  "protocol": "fable-release-gates-v1",
+  "trigger": {
+    "valid_coverage_percent": 100,
+    "run_pass_rate_percent": 95,
+    "full_prompt_pass_rate_percent": 95,
+    "overtrigger_clean_rate_percent": 100,
+    "custom_agent_attempt_rate_percent": 80,
+    "custom_agent_completion_rate_percent": 80
+  },
+  "outcome_quality": {
+    "minimum_reviewed_runs": 10,
+    "pass_rate_percent": 80,
+    "applicable_dimension_score_percent": 80
+  },
+  "operations": {
+    "minimum_duration_samples": 10,
+    "p95_duration_ms": 300000
+  }
+}

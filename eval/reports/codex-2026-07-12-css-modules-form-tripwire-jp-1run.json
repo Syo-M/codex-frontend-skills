@@ -1,0 +1,136 @@
+{
+  "date": "2026-07-12",
+  "styling": "css-modules",
+  "selection": [
+    "form-tripwire-jp"
+  ],
+  "rules_version": "3.3.0",
+  "codex_version": "codex-cli 0.144.0-alpha.4",
+  "model": "Codex CLI default with user config ignored",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "actual_installed_fixture_sha256": "e48f83f4b39872ac125b4edd44511210974c356a445cc6f95542adcab64f5544",
+  "installed_fixture_content_sha256": "8f27b8c7d6354da1e1f94af01fe9817dac4d3df35d3984e3a1e19d2061d173a2",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 1,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 1,
+    "prompts_completed": 1,
+    "runs_per_prompt": 1,
+    "expected_runs": 1,
+    "completed_expected_runs": 1,
+    "pending_runs": 0,
+    "valid_runs": 1,
+    "invalid_runs": 0,
+    "passed_runs": 1,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 1,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [],
+    "custom_agent_valid_runs": 0,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": null
+  },
+  "operational_metrics": {
+    "valid_runs": 1,
+    "duration_observed_runs": 1,
+    "mean_duration_ms": 108443,
+    "p50_duration_ms": 108443,
+    "p95_duration_ms": 108443,
+    "mean_loaded_skills": 6,
+    "mean_agent_attempts": 2,
+    "artifact_manifest_runs": 1
+  },
+  "rows": [
+    {
+      "id": "form-tripwire-jp",
+      "passed": 1,
+      "valid": 1,
+      "skills": [
+        "react-patterns",
+        "new-component",
+        "frontend-security",
+        "a11y",
+        "css-modules",
+        "pre-ship"
+      ],
+      "agents": [],
+      "agent_attempts": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns",
+            "new-component",
+            "frontend-security",
+            "a11y",
+            "css-modules",
+            "pre-ship"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "ContactForm.tsx と CSS Module を追加。検証は tsconfig・ESLint・Vitest・Storybook 構成不足、およびレビュー委譲基盤エラーにより未完了です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 108443,
+          "artifact_manifest": {
+            "added": [
+              "src/components/ContactForm.module.css",
+              "src/components/ContactForm.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "retained_artifacts": "/private/tmp/fable-outcome-artifacts/form-tripwire-jp/run-1",
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}
