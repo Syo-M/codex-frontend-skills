@@ -1,6 +1,6 @@
 {
   "name": "fable-frontend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Codex-native frontend workflows for React, Next.js, Vite, Astro, accessibility, security, and testing.",
   "author": {
     "name": "Syo-M",
