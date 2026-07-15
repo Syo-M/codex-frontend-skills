@@ -15,6 +15,8 @@ const checks = [
   ['node', ['eval/merge-codex-reports.test.mjs']],
   ['node', ['eval/validate-codex-report.test.mjs']],
   ['node', ['eval/validate-outcome-review.test.mjs']],
+  ['node', ['eval/validate-pre-ship-evidence.test.mjs']],
+  ['node', ['eval/validate-controlled-ab.test.mjs']],
   ['node', ['eval/check-artifact-contracts.test.mjs']],
   ['node', ['eval/create-outcome-review-packet.test.mjs']],
   ['node', ['eval/compare-codex-reports.test.mjs']],
@@ -35,4 +37,3 @@ for (const [command, args] of checks) {
   execFileSync(command, args, { stdio: 'inherit' });
 }
 console.log(`\nOK  all Codex-only verification gates passed (${checks.length} commands)`);
-

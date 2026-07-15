@@ -54,7 +54,7 @@ Classify the deliverable first: production app, component/library package, stati
 
 ## Sensitive paths — human sign-off required
 
-AI agents must not modify without explicit human approval: CI/release/deploy configuration; auth/session/payment modules; security headers/CSP; lockfiles; and privileged Codex instructions, profiles, generated plugin output, or build/install scripts (`AGENTS*.md`, `profiles/**`, `.agents/**`, `.codex/**`, `platforms/codex/**`, `plugins/fable-frontend/**`, and their generators/installers). Propose the specific diff and wait before the write; approval cannot be backdated. Codex `PreToolUse` cannot pause for an approval prompt, so enforce this with pre-write sign-off plus CODEOWNERS/branch protection.
+AI agents must not modify without explicit human approval: CI/release/deploy configuration; auth/session/payment modules; security headers/CSP; lockfiles; and privileged Codex instructions, profiles, generated plugin output, or build/install scripts (`AGENTS*.md`, `profiles/**`, `.agents/**`, `.codex/**`, `platforms/codex/**`, `plugins/codex-frontend-skills/**`, and their generators/installers). Propose the specific diff and wait before the write; approval cannot be backdated. Codex `PreToolUse` cannot pause for an approval prompt, so enforce this with pre-write sign-off plus CODEOWNERS/branch protection.
 
 ## Git & PR conventions
 

@@ -5,7 +5,7 @@ This repository distributes Codex skills, custom agents, project guidance, profi
 ## Sources and generated output
 
 - Treat `.agents/skills/`, `.codex/agents/`, `profiles/`, `templates/AGENTS.project.md`, and `platforms/codex/` as authoritative Codex sources.
-- `plugins/fable-frontend/` is generated. Rebuild it with `node scripts/build-codex-plugin.mjs`; do not edit it directly.
+- `plugins/codex-frontend-skills/` is generated. Rebuild it with `node scripts/build-codex-plugin.mjs`; do not edit it directly.
 - `AGENTS.md` governs maintenance of this repository. `templates/AGENTS.project.md` is the guidance installed into consumer frontend projects.
 
 ## Verification

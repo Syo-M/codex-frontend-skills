@@ -2,6 +2,8 @@
 
 A missing item is **NOT CONFIGURED**, never a pass.
 
+The live values below are preserved pre-2.0 baselines. They remain useful historical evidence but do not count as a 2.0.0 live remeasurement.
+
 | Check | Current evidence |
 |---|---|
 | Codex distribution and installer | PASS — local `node scripts/verify.mjs` |
@@ -12,6 +14,7 @@ A missing item is **NOT CONFIGURED**, never a pass.
 | Model-pinned comparison | MEASURED — Terra completes delegation; Mini does not |
 | Next.js / Astro / Tailwind positive triggers | PASS — 3/3, 3/3, 12/12 |
 | Framework negative/outcome coverage | NOT CONFIGURED |
+| Controlled with/without-skills causal uplift | NOT CONFIGURED — tracked separately from application outcome and not inferred from activation |
+| Version 2.0.0 live regression remeasurement | NOT CONFIGURED — local 27-gate verification passes; model run not started |
 
 Before a release, run the verification suite, validate the intended evidence reports, and record any remaining limits in [EVALUATION.md](EVALUATION.md).
-

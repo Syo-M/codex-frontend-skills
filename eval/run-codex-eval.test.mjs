@@ -10,7 +10,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
 const runner = join(here, 'run-codex-eval.mjs');
 const validator = join(here, 'validate-codex-report.mjs');
-const temp = mkdtempSync(join(tmpdir(), 'fable-codex-eval-runner-test-'));
+const temp = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-eval-runner-test-'));
 const bin = join(temp, 'bin');
 mkdirSync(bin);
 const codex = join(bin, 'codex');

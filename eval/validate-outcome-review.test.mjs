@@ -6,10 +6,10 @@ import { join } from 'node:path';
 import { strictEqual } from 'node:assert';
 
 const root = new URL('.', import.meta.url).pathname;
-const dir = mkdtempSync(join(tmpdir(), 'fable-outcome-review-'));
+const dir = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-outcome-review-'));
 const path = join(dir, 'review.json');
 writeFileSync(path, `${JSON.stringify({
-  protocol: 'fable-outcome-review-v1',
+  protocol: 'codex-frontend-skills-outcome-review-v2',
   report: 'example.json',
   reviewer: 'independent-reviewer',
   blinded: true,

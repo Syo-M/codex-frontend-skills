@@ -1,4 +1,4 @@
-# Fable Frontend Skills for Codex
+# Codex Frontend Skills
 
 CodexでReact、Next.js、Vite、Astroのフロントエンド開発を安全かつ一貫して進めるための、22個のスキル、4つのread-only中心のcustom agent、導入ガイド、評価ハーネスです。
 
@@ -20,7 +20,7 @@ cd codex-frontend-skills
 ./install.sh /path/to/your-project --styling css-modules
 ```
 
-既存の`AGENTS.md`がある場合は、Fable管理ブロックとして安全に追記します。既存スキルは既定で上書きしません。
+既存の`AGENTS.md`がある場合は、Codex Frontend Skills管理ブロックとして安全に追記します。旧`fable-skills`管理ブロックは次回インストール時に新しい識別子へ自動移行され、既存スキルは既定で上書きしません。
 
 ```bash
 ./install.sh /path/to/your-project --styling tailwind
@@ -41,6 +41,8 @@ cd codex-frontend-skills
 Custom agents: `security-reviewer`, `a11y-auditor`, `dependency-vetter`, `test-author`。
 
 ## Quality evidence
+
+The figures below are the published **pre-2.0 baseline** for internal quality, activation behavior, and delivered artifact quality. Version 2.0.0 has passed local verification but has not yet been live remeasured. These figures do **not** establish causal uplift over Codex without this distribution; controlled with/without-skills uplift is currently **NOT CONFIGURED**.
 
 - Internal rubric: **93.0 / 100.0**（Engineering 94.0 / Security 94.0 / AI/Codex use 91.0）
 - Codex persistent-agent activation: **90/90 valid, 90/90 PASS**
@@ -67,7 +69,7 @@ The verification suite is local and does not invoke a model. Live reports and bl
 
 ## Security and scope
 
-Fable is an instruction and review layer, not a replacement for code review, CI, branch protection, secret scanning, SAST/DAST, or organization-specific threat modelling. Read [SECURITY.md](SECURITY.md) before production adoption.
+Codex Frontend Skills is an instruction and review layer, not a replacement for code review, CI, branch protection, secret scanning, SAST/DAST, or organization-specific threat modelling. Read [SECURITY.md](SECURITY.md) before production adoption.
 
 ## Contributing and releases
 
@@ -76,4 +78,3 @@ Read [MAINTENANCE.md](MAINTENANCE.md) and [RELEASE_CHECKLIST.md](RELEASE_CHECKLI
 ## License
 
 [MIT](LICENSE)
-

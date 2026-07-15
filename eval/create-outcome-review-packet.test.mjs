@@ -7,7 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const temp = mkdtempSync(join(tmpdir(), 'fable-review-packet-'));
+const temp = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-review-packet-'));
 const retained = join(temp, 'retained');
 const output = join(temp, 'packet');
 const artifact = 'src/components/ContactForm.tsx';
@@ -38,4 +38,3 @@ strictEqual(packet.cases.length, 1);
 strictEqual(existsSync(join(output, packet.cases[0].changed_artifacts[0])), true);
 strictEqual(Object.hasOwn(packet.cases[0], 'skills'), false);
 console.log('OK  blinded outcome-review packet contains only request and changed artifacts');
-

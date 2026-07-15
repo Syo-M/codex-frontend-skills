@@ -4,7 +4,9 @@
 
 This document records evidence for the Codex-only distribution in this repository. Trigger observations are schema-constrained Codex self-reports combined with CLI success; they are useful operational evidence but are not host-level SkillLoaded telemetry.
 
-## Internal rubric
+Version 2.0.0 changes the active skills and product identifiers. It has passed the local 27-gate verification suite, but no 2.0.0 live model series has been run yet. The model-run figures below are preserved pre-2.0 baselines and must not be presented as 2.0.0 remeasurement.
+
+## Published internal baseline (pre-2.0)
 
 | Persona | Score / 100.0 |
 |---|---:|
@@ -15,7 +17,7 @@ This document records evidence for the Codex-only distribution in this repositor
 
 The score is a structured internal assessment, not an independent certification. It is intentionally kept separate from trigger and outcome measurements.
 
-## Release-grade activation evidence
+## Published activation baseline (pre-2.0)
 
 Persistent custom-agent jobs, immutable installed fixtures, and three runs per prompt:
 
@@ -33,7 +35,7 @@ Report: `eval/reports/codex-2026-07-12-css-modules-all-persistent-contract-v1-3r
 
 That complete series used the CLI default with user configuration ignored. It is not retroactively labelled as a specific model.
 
-## Model-pinned and framework evidence
+## Published model-pinned and framework baseline (pre-2.0)
 
 All entries below used Codex CLI 0.144.1, `--model <id> --require-model`, `--persistent-agent-jobs`, and `--invalid-retries 0`.
 
@@ -64,12 +66,27 @@ A reviewer received only each request, changed artifacts, and a review template;
 
 The review identified whitespace-only validation and visually weak modal treatment as minor quality differences. The relevant skills were strengthened and targeted trigger remeasurement passed 6/6. That follow-up is a trigger test, not a second blinded outcome review.
 
+## Application outcome vs harness causal uplift
+
+These are intentionally separate scorecards:
+
+| Evidence class | Current status | What it supports |
+|---|---:|---|
+| Application outcome quality | **92.7%**, 10/10 PASS | The retained implementations met the blinded review rubric. |
+| Integrated application outcome | Project-specific; score belongs with that project's frozen report | The delivered application can be evaluated as a product outcome. |
+| Harness causal uplift | **NOT CONFIGURED** | No same-model, same-prompt, same-fixture paired with/without-skills series has been completed. |
+
+Do not convert an application score or activation rate into a harness-uplift score. A controlled comparison must use at least three paired seeds per task, blinded review, identical budgets and permissions, and the contract in `eval/controlled-ab.schema.json`; validate it with `eval/validate-controlled-ab.mjs`.
+
+The historical Markdown reports under `eval/reports/` whose filenames begin with `v1.8.0` through `v3.0.0` are imported Claude-era evidence. They are retained for provenance and are not current Codex product measurements. JSON reports named `codex-*` are the Codex harness series.
+
 ## Limits and next evidence
 
 - Framework evidence is positive-trigger coverage only; it does not yet include framework-specific negative prompts or blinded outcome samples.
 - The full 90-run series is not model-pinned. A future Terra-only full series would strengthen reproducibility.
 - Results are from one Codex CLI version and the recorded models. They should not be generalized to unmeasured model versions or custom configurations.
 - Production adopters still need their own CI, ownership, security review, and project-specific acceptance tests.
+- Causal harness uplift remains NOT CONFIGURED until the controlled A/B protocol above is completed.
 
 ## Reproduce
 
@@ -80,4 +97,3 @@ node eval/release-readiness.mjs \
   --trigger eval/reports/codex-2026-07-12-css-modules-all-persistent-contract-v1-3run.json \
   --outcome eval/reviews/2026-07-13-outcome-quality-10cases.json
 ```
-

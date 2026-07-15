@@ -27,7 +27,7 @@ for (const { report } of reports) {
 }
 const ranked = (map) => [...map.entries()].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 console.log(JSON.stringify({
-  analysis_protocol: 'fable-codex-local-trend-v1',
+  analysis_protocol: 'codex-frontend-skills-local-trend-v2',
   reports: reports.map(({ path, report }) => ({
     report: basename(path),
     summary: report.summary ?? 'NOT CONFIGURED: legacy report has no summary',

@@ -46,7 +46,7 @@ if (!readFileSync(join(root, 'SECURITY.md'), 'utf8').includes('AGENTS.md')) {
 }
 
 const allProfileSkills = new Set([...sourceSkills, 'tailwind']);
-const temp = mkdtempSync(join(tmpdir(), 'fable-codex-quality-'));
+const temp = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-quality-'));
 try {
   for (const profile of ['css-modules', 'tailwind', 'minimal']) {
     const output = join(temp, profile);
@@ -73,4 +73,3 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(`OK  Codex prompt quality: ${sourceSkills.length} source skills and 3 profiles`);
-

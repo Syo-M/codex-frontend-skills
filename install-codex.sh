@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install Codex-native Fable guidance into a consuming project.
+# Install Codex Frontend Skills guidance into a consuming project.
 # Copies repo skills and custom agents, then installs or merges active AGENTS.md guidance.
 set -euo pipefail
 
@@ -77,7 +77,7 @@ guidance_state() {
     if cmp -s "$TMP/AGENTS.md" "$TARGET/AGENTS.md"; then echo "synchronized"; else echo "differing"; fi
   elif node "$SRC/scripts/merge-agents.mjs" "$TARGET/AGENTS.md" "$TMP/AGENTS.md" --check >/dev/null 2>&1; then
     echo "synchronized"
-  elif grep -qF '<!-- fable-skills:start' "$TARGET/AGENTS.md" || grep -qF '<!-- fable-skills:end' "$TARGET/AGENTS.md"; then
+  elif grep -qE '<!-- (codex-frontend-skills|fable-skills):(start|end)' "$TARGET/AGENTS.md"; then
     echo "malformed"
   else
     echo "inactive"
@@ -90,8 +90,11 @@ if [[ -n "$CHECK" ]]; then
   guidance="$(guidance_state)"
   echo "Codex install check ($STYLING): $((skills_same + agents_same)) identical, $((skills_diff + agents_diff)) differ, $((skills_missing + agents_missing)) missing"
   echo "  AGENTS.md guidance: $guidance"
-  if [[ -f "$TARGET/.codex/fable-skills-version" ]]; then
-    sed 's/^/  /' "$TARGET/.codex/fable-skills-version"
+  if [[ -f "$TARGET/.codex/codex-frontend-skills-version" ]]; then
+    sed 's/^/  /' "$TARGET/.codex/codex-frontend-skills-version"
+  elif [[ -f "$TARGET/.codex/fable-skills-version" ]]; then
+    echo "  legacy install stamp (migrates on next install):"
+    sed 's/^/    /' "$TARGET/.codex/fable-skills-version"
   else
     echo "  install stamp: missing"
   fi
@@ -127,19 +130,19 @@ for source_dir in "$TMP/.agents/skills" "$TMP/.codex/agents"; do
 done
 
 assert_no_symlink_path "AGENTS.md"
-assert_no_symlink_path "AGENTS.md.fable-skills"
+assert_no_symlink_path "AGENTS.md.codex-frontend-skills"
 if [[ ! -f "$TARGET/AGENTS.md" ]]; then
   install_file "$TMP/AGENTS.md" "AGENTS.md"
   echo "[$RUN] AGENTS.md: install"
 elif head -1 "$TARGET/AGENTS.md" | grep -qF '<!-- GENERATED FILE — AGENTS.md is derived'; then
   install_file "$TMP/AGENTS.md" "AGENTS.md"
-  echo "[$RUN] AGENTS.md: Fable-owned generated file"
+  echo "[$RUN] AGENTS.md: Codex Frontend Skills generated file"
 else
-  install_file "$TMP/AGENTS.md" "AGENTS.md.fable-skills"
+  install_file "$TMP/AGENTS.md" "AGENTS.md.codex-frontend-skills"
   if [[ -n "$NO_MERGE" ]]; then
-    echo "[$RUN] AGENTS.md: merge skipped; AGENTS.md.fable-skills is not automatically active"
+    echo "[$RUN] AGENTS.md: merge skipped; AGENTS.md.codex-frontend-skills is not automatically active"
   elif [[ -n "$DRYRUN" ]]; then
-    echo "[$RUN] AGENTS.md: append or refresh managed Fable block"
+    echo "[$RUN] AGENTS.md: append, migrate, or refresh managed Codex Frontend Skills block"
   else
     node "$SRC/scripts/merge-agents.mjs" "$TARGET/AGENTS.md" "$TMP/AGENTS.md"
   fi
@@ -151,7 +154,7 @@ if [[ "$STYLING" != "tailwind" && -d "$TARGET/.agents/skills/tailwind" ]]; then 
 [[ -z "$leftovers" ]] || echo "WARNING: old profile skills remain: $leftovers (remove after review)"
 
 if [[ -z "$DRYRUN" ]]; then
-  assert_no_symlink_path ".codex/fable-skills-version"
+  assert_no_symlink_path ".codex/codex-frontend-skills-version"
   mkdir -p "$TARGET/.codex"
   read -r skills_same skills_diff skills_missing <<< "$(compare_tree "$TMP/.agents/skills" "$TARGET/.agents/skills")"
   read -r agents_same agents_diff agents_missing <<< "$(compare_tree "$TMP/.codex/agents" "$TARGET/.codex/agents")"
@@ -166,7 +169,7 @@ if [[ -z "$DRYRUN" ]]; then
   [[ "$guidance" == "malformed" ]] && state="invalid"
   printf 'source: https://github.com/Syo-M/codex-frontend-skills\nversion: %s\nstyling: %s\nstate: %s\nagents-guidance: %s\nidentical: %s\ndiffering: %s\nmissing: %s\ninstalled: %s\n' \
     "$VERSION" "$STYLING" "$state" "$guidance" "$((skills_same + agents_same))" "$((skills_diff + agents_diff))" \
-    "$((skills_missing + agents_missing))" "$(date +%Y-%m-%d)" > "$TARGET/.codex/fable-skills-version"
+    "$((skills_missing + agents_missing))" "$(date +%Y-%m-%d)" > "$TARGET/.codex/codex-frontend-skills-version"
 fi
 
 echo "$RUN result: $copied installed, $skipped skipped, $overwritten overwritten — Codex $VERSION"

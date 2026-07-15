@@ -34,7 +34,7 @@ const runs = Number(arg('runs', String(resumeData?.summary?.runs_per_prompt ?? 1
 const only = (resumeData?.selection ?? arg('only', '').split(',').filter(Boolean));
 const styling = arg('styling', resumeData?.styling ?? 'css-modules');
 const fixtureProfile = arg('fixture', resumeData?.fixture_profile ?? 'vite-react');
-const workdir = arg('workdir', join(tmpdir(), `fable-codex-eval-${styling}`));
+const workdir = arg('workdir', join(tmpdir(), `codex-frontend-skills-eval-${styling}`));
 const dryRun = process.argv.includes('--dry-run');
 const fixtureSmoke = process.argv.includes('--fixture-smoke');
 const resumeCheck = process.argv.includes('--resume-check');
@@ -90,7 +90,7 @@ const reportPath = resumeReportArg
     ? resolve(reportArg)
     : join(here, 'reports', `codex-${date}-${styling}-${selection}-${runs}run.json`);
 
-const installStampPath = '.codex/fable-skills-version';
+const installStampPath = '.codex/codex-frontend-skills-version';
 const hashTree = (directory, installedDate = '') => {
   const hash = createHash('sha256');
   const visit = (current, prefix = '') => {
@@ -283,9 +283,9 @@ const runOnce = (prompt, runIndex) => {
   const schemaPath = join(runWorkdir, '.codex-eval-output-schema.json');
   writeFileSync(schemaPath, observationSchema);
   const instruction = `${prompt.prompt}\n\n` +
-    'This is a trigger evaluation in a disposable project. Perform enough of the task to select and use the correct Fable instructions. ' +
-    'When the task matches a named Fable custom agent, delegate once and wait for its report before using a parent fallback. ' +
-    'In the final JSON, list only Fable skills whose SKILL.md body you actually used, and only custom agents actually delegated to. ' +
+    'This is a trigger evaluation in a disposable project. Perform enough of the task to select and use the correct Codex Frontend Skills instructions. ' +
+    'When the task matches a named Codex Frontend Skills custom agent, delegate once and wait for its report before using a parent fallback. ' +
+    'In the final JSON, list only Codex Frontend Skills whose SKILL.md body you actually used, and only custom agents actually delegated to. ' +
     'In agent_attempts, list every custom agent role whose delegation you initiated, whether it completed or failed. ' +
     'In agents, list only roles whose delegated report completed; a failed delegation belongs only in agent_attempts. ' +
     'Do not infer names merely from the AGENTS.md index. Keep summary concise.';

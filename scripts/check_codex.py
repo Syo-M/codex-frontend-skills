@@ -81,7 +81,7 @@ for agent_path in agent_paths:
     if data.get("sandbox_mode") != expected_sandbox:
         fail(f"{agent_path.relative_to(ROOT)}: sandbox_mode must be {expected_sandbox}")
 
-plugin_root = ROOT / "plugins/fable-frontend"
+plugin_root = ROOT / "plugins/codex-frontend-skills"
 manifest_path = plugin_root / ".codex-plugin/plugin.json"
 manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 if plugin_root.name != manifest.get("name"):

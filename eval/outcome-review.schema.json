@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Fable outcome-quality review v1",
+  "title": "Codex Frontend Skills outcome-quality review v2",
   "type": "object",
   "required": ["protocol", "reviewer", "blinded", "reviews"],
   "anyOf": [
@@ -8,7 +8,7 @@
     { "required": ["reports"] }
   ],
   "properties": {
-    "protocol": { "type": "string", "enum": ["fable-outcome-review-v1"] },
+    "protocol": { "type": "string", "enum": ["codex-frontend-skills-outcome-review-v2", "fable-outcome-review-v1"] },
     "report": { "type": "string", "minLength": 1 },
     "reports": {
       "type": "array",
