@@ -10,7 +10,6 @@
 /scripts/ @Syo-M
 /install.sh @Syo-M
 /install-codex.sh @Syo-M
-/plugins/fable-frontend/ @Syo-M
+/plugins/codex-frontend-skills/ @Syo-M
 /eval/ @Syo-M
 /SECURITY.md @Syo-M
-

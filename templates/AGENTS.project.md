@@ -34,6 +34,19 @@ Frontend project. Detailed conventions live in `.agents/skills/` and load on dem
 - Verify, don't assume: confirm a referenced file, dependency, export, or config flag actually exists — and check the installed major version — before relying on it. A name appearing in a prompt or rule doesn't guarantee it's present; check for yourself.
 - Destructive actions (deleting files, rewriting configs, force operations): state intent and confirm first.
 
+## UI skill ownership and precedence
+
+Several UI skills may load for one task. Combine them by ownership instead of letting the last-loaded skill win:
+
+1. Security and accessibility invariants are hard constraints. `frontend-security` owns trust boundaries; `a11y` owns semantics, keyboard behavior, focus, announcements, and contrast. Visual intent never overrides them.
+2. The framework skill and `react-patterns` own runtime boundaries, Server/Client placement, data flow, and component behavior.
+3. `design-system` owns shared component APIs, semantic token meaning, typography/icon vocabulary, and whether a pattern belongs in the reusable system.
+4. The active styling skill owns concrete selectors/classes, token declarations, responsive layout, and theme implementation. It implements the design-system contract rather than redefining it.
+5. `motion` owns temporal behavior and animation technique; `images-media` owns asset selection, delivery, intrinsic sizing, and loading. Both must use design tokens and satisfy the a11y/security constraints above.
+6. `new-component` orchestrates the complete scaffold and tests; it does not override any specialist skill's decisions.
+
+When two rules still conflict, report the conflict and follow the highest item above. Do not duplicate ownership by implementing the same concern independently in multiple layers.
+
 ## Automation layers
 
 - Keep the always-on floor in `AGENTS.md`; task-specific detail remains authoritative in `.agents/skills/`.

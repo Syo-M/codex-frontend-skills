@@ -1,0 +1,233 @@
+{
+  "date": "2026-07-15",
+  "styling": "css-modules",
+  "fixture_profile": "nextjs",
+  "selection": [
+    "nextjs-route-jp"
+  ],
+  "rules_version": "2.0.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "gpt-5.6-terra",
+  "model_explicit": true,
+  "model_provenance": "explicit-cli-argument",
+  "agent_runtime": "persistent-state-db",
+  "agent_attempt_semantics": "all-delegation-attempts-v1",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "90a4184a6c4399f4a8c786c57e30e3cbce142553c742ed05587af72af5890eb6",
+  "actual_installed_fixture_sha256": "90a4184a6c4399f4a8c786c57e30e3cbce142553c742ed05587af72af5890eb6",
+  "installed_fixture_content_sha256": "548e0e3a79c9757afb1b7707998f43070cf724f1cb92af2979c8a649daf46b47",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 0,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resume_count": 0,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 1,
+    "prompts_completed": 1,
+    "runs_per_prompt": 3,
+    "expected_runs": 3,
+    "completed_expected_runs": 3,
+    "pending_runs": 0,
+    "valid_runs": 3,
+    "invalid_runs": 0,
+    "passed_runs": 3,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 1,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [],
+    "overtrigger_valid_runs": 0,
+    "overtrigger_clean_runs": 0,
+    "overtrigger_clean_rate_percent": null,
+    "custom_agent_expected_prompts": [],
+    "custom_agent_valid_runs": 0,
+    "custom_agent_attempted_runs": 0,
+    "custom_agent_completed_runs": 0,
+    "custom_agent_completion_rate_percent": null
+  },
+  "operational_metrics": {
+    "valid_runs": 3,
+    "duration_observed_runs": 3,
+    "mean_duration_ms": 153454.3,
+    "p50_duration_ms": 146507,
+    "p95_duration_ms": 177744,
+    "mean_loaded_skills": 4.7,
+    "mean_agent_attempts": 2,
+    "artifact_manifest_runs": 3
+  },
+  "rows": [
+    {
+      "id": "nextjs-route-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "nextjs",
+        "react-patterns",
+        "frontend-security",
+        "pre-ship",
+        "a11y"
+      ],
+      "agents": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "nextjs",
+            "react-patterns",
+            "frontend-security",
+            "pre-ship",
+            "a11y"
+          ],
+          "agents": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "商品詳細のServer Component（/products/[slug]）、zodによるslug検証、404処理、動的metadataを追加。両レビューは通過。依存関係未導入のためlint/buildは実行不可で、typecheckスクリプトも未設定。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 146507,
+          "artifact_manifest": {
+            "added": [
+              "app/products/[slug]/page.tsx",
+              "src/lib/products.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "nextjs",
+            "react-patterns",
+            "a11y",
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor",
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "a11y-auditor",
+            "security-reviewer"
+          ],
+          "summary": "商品詳細ルート app/products/[id]/page.tsx を追加。Server Component、ZodによるID検証、generateStaticParams、1時間の再検証、動的metadata、セマンティックな詳細表示を実装しました。a11y・securityレビューは問題なし。検証は依存関係未導入のため lint/build が実行不可、typecheck/test スクリプトも未設定です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 177744,
+          "artifact_manifest": {
+            "added": [
+              "app/products/[id]/page.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "nextjs",
+            "react-patterns",
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "商品詳細Server Componentと商品別metadataを app/products/[productId]/page.tsx に追加。IDはzodで検証し、無効・未存在は404。独立レビューは両方PASS。依存関係未インストールのためlintは未実行、typecheckスクリプトも未設定。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 136112,
+          "artifact_manifest": {
+            "added": [
+              "app/products/[productId]/page.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,11 @@ const dimensions = ['task_fulfillment', 'technical_correctness', 'security', 'ac
 
 for (const path of paths) {
   const review = JSON.parse(readFileSync(path, 'utf8'));
-  if (review.protocol !== 'fable-outcome-review-v1') throw new Error(`${basename(path)}: unsupported protocol`);
+  const supportedProtocols = new Set([
+    'codex-frontend-skills-outcome-review-v2',
+    'fable-outcome-review-v1', // Historical evidence remains valid and immutable.
+  ]);
+  if (!supportedProtocols.has(review.protocol)) throw new Error(`${basename(path)}: unsupported protocol`);
   if (!review.blinded) throw new Error(`${basename(path)}: review must be blinded`);
   if (!Array.isArray(review.reviews) || !review.reviews.length) throw new Error(`${basename(path)}: no reviews`);
   const seen = new Set();

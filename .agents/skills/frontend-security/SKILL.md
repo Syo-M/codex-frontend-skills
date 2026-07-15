@@ -22,6 +22,7 @@ Order of defense: don't accept untrusted data → validate at the boundary → e
 - Bound every user-supplied string with `.max(n)` — unbounded input is a DoS/ReDoS vector.
 - For identifiers, names, and other strings where surrounding whitespace has no meaning, normalize before validating: `z.string().trim().min(1).max(n)`. Explicitly test a whitespace-only value; `.min(1)` alone accepts a single space. Do not trim passwords, signed payloads, or fields where whitespace is meaningful.
 - Locale-formatted input (decimal comma, native digits): parse to a canonical form first, then validate the canonical value (see `i18n`).
+- Validator-native error text is internal implementation detail and may leak the wrong language. For user-visible errors, map stable issue/path combinations to the active message catalog and test every supported locale; see [references/localized-validation.md](references/localized-validation.md).
 - ReDoS: never execute user-controlled regex; cap input length before any regex; avoid nested quantifiers (`(a+)+`).
 - Prototype pollution: never recursively merge user JSON into existing objects; reject `__proto__` / `constructor` / `prototype` keys; prefer `Map` or `Object.create(null)` for user-keyed lookups.
 - IDs from the client are claims, not facts: after auth, check the resource belongs to / is permitted for this user (IDOR). Per-resource, in every action/handler — middleware route guards are not enough.

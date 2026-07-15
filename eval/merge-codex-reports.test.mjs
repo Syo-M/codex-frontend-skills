@@ -5,7 +5,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 
-const temp = mkdtempSync(join(tmpdir(), 'fable-merge-eval-'));
+const temp = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-merge-eval-'));
 const common = {
   date: '2026-07-11',
   styling: 'css-modules',

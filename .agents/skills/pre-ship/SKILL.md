@@ -7,6 +7,8 @@ description: "Pre-merge verification covering scope, typecheck, lint, affected t
 
 Run the gates below in order against the current change set (`git diff` + untracked files). If Git metadata is unavailable, use the files named or touched in the task and mark scope confidence DEGRADED. Report command summaries faithfully, but always redact secrets, credentials, tokens, PII, and exploit payloads. A failing gate is reported, never worked around, and the change is not "done" until all applicable gates pass or the human explicitly accepts a documented exception.
 
+If `pre-ship.evidence.json` exists, read [references/evidence-manifest.md](references/evidence-manifest.md) before running gates. Ingest only checks whose recorded scope and revision still match the current change; stale evidence is rerun or reported as stale, never carried forward as PASS. Create or refresh the manifest when the user asks for durable evidence, when a repository policy requires it, or when handing the result to another reviewer.
+
 ## Gates
 
 1. **Scope** — `git status` + `git diff --stat`: list changed files; classify what they touch (boundary code? UI? styles? tests? sensitive paths?). This decides which later gates apply.
@@ -21,3 +23,5 @@ Run the gates below in order against the current change set (`git diff` + untrac
 ## Report format
 
 One table: gate → command run → result (redacted exit/summary line) → PASS / FAIL / NOT CONFIGURED / NOT APPLICABLE / SKIPPED / DEGRADED. Then the verdict: **READY TO SHIP** or **NOT READY** with blocking items first. DEGRADED assurance needs an explicit human acceptance to become READY. Never summarize a failure as "minor".
+
+When a durable manifest is produced, the human-readable table and `pre-ship.evidence.json` must agree. Browser journeys, visual baselines, audits, reviewer passes, and unresolved human checks belong in the same manifest as separate check kinds; a successful build cannot overwrite or imply them.

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Codex Frontend Skills controlled A/B outcome comparison v1",
+  "type": "object",
+  "required": ["protocol", "comparison_id", "model", "prompt_set_sha256", "blinded_review", "same_conditions", "pairs"],
+  "properties": {
+    "protocol": { "const": "codex-frontend-skills-controlled-ab-v1" },
+    "comparison_id": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "model": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "prompt_set_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "blinded_review": { "const": true },
+    "same_conditions": {
+      "type": "object",
+      "required": ["model", "prompt", "fixture", "budget", "permissions"],
+      "properties": {
+        "model": { "const": true },
+        "prompt": { "const": true },
+        "fixture": { "const": true },
+        "budget": { "const": true },
+        "permissions": { "const": true }
+      },
+      "additionalProperties": false
+    },
+    "pairs": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["task_id", "seed", "with_skills", "without_skills"],
+        "properties": {
+          "task_id": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "seed": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "with_skills": { "$ref": "#/$defs/outcome" },
+          "without_skills": { "$ref": "#/$defs/outcome" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "outcome": {
+      "type": "object",
+      "required": ["completed", "reviewer_score", "defects", "tool_calls", "duration_ms", "regressions"],
+      "properties": {
+        "completed": { "type": "boolean" },
+        "reviewer_score": { "type": "number", "minimum": 0, "maximum": 100 },
+        "defects": { "type": "integer", "minimum": 0 },
+        "tool_calls": { "type": "integer", "minimum": 0 },
+        "duration_ms": { "type": "integer", "minimum": 0 },
+        "regressions": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

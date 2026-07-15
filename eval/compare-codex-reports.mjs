@@ -51,7 +51,7 @@ const comparisons = reports.map((entry, index) => {
   };
 });
 console.log(JSON.stringify({
-  comparison_protocol: 'fable-codex-reproducibility-v1',
+  comparison_protocol: 'codex-frontend-skills-reproducibility-v2',
   comparable: true,
   styling: baseline.styling,
   fixture_profile: baseline.fixture_profile ?? 'vite-react',

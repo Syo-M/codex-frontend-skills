@@ -1,5 +1,5 @@
 {
-  "protocol": "fable-release-gates-v1",
+  "protocol": "codex-frontend-skills-release-gates-v2",
   "trigger": {
     "valid_coverage_percent": 100,
     "run_pass_rate_percent": 95,

@@ -52,6 +52,7 @@ Creating a brand-new component from scratch? Follow the `new-component` pipeline
 
 - Handler props named `onX`, internal handlers `handleX`.
 - Prefer uncontrolled inputs + form submission (FormData / Server Actions / form libraries) for plain forms; controlled inputs only when you need per-keystroke logic.
+- For a high-consequence form whose safe submission depends on client hydration, read [references/hydration-ready-forms.md](references/hydration-ready-forms.md). Prefer progressive enhancement; when that is impossible, render the submit path inert on the server and enable it only after hydration.
 
 ## Enforcement
 

@@ -7,6 +7,8 @@ description: "Next.js-specific App Router work: Server/Client Components, data f
 
 Check the installed Next.js major version (`package.json`) before using version-specific APIs — caching semantics changed significantly across 14 → 15 → 16.
 
+When the repository uses Vinext, Cloudflare Workers/Sites, D1, or a Storybook graph beside Vinext, also read [references/vinext-sites.md](references/vinext-sites.md). Treat Vinext compatibility as version-specific; do not assume every Next.js API or Node dependency works in `workerd`.
+
 ## Server vs Client Components
 
 - Server Components are the default. Add `'use client'` only at interaction leaves (event handlers, state, browser APIs) — never on layouts/pages wholesale.

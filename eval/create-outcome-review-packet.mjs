@@ -63,7 +63,7 @@ for (const { path: reportPath, data: report } of reports) {
 }
 mkdirSync(output, { recursive: true });
 writeFileSync(join(output, 'packet.json'), `${JSON.stringify({
-  protocol: 'fable-outcome-review-packet-v1',
+  protocol: 'codex-frontend-skills-outcome-review-packet-v2',
   source_reports: reportPaths.map((reportPath) => basename(reportPath)),
   blinded_to_skill_expectations: true,
   reviewer_instructions: [
@@ -75,7 +75,7 @@ writeFileSync(join(output, 'packet.json'), `${JSON.stringify({
   cases,
 }, null, 2)}\n`);
 writeFileSync(join(output, 'review.template.json'), `${JSON.stringify({
-  protocol: 'fable-outcome-review-v1',
+  protocol: 'codex-frontend-skills-outcome-review-v2',
   reports: reportPaths.map((reportPath) => basename(reportPath)),
   reviewer: 'replace-with-reviewer-identity',
   blinded: true,

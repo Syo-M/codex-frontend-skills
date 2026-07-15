@@ -9,10 +9,10 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const install = join(root, 'install.sh');
-const sandbox = mkdtempSync(join(tmpdir(), 'fable-codex-install-'));
+const sandbox = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-install-'));
 const run = (target, ...args) => execFileSync(install, [target, ...args], { encoding: 'utf8' });
 const assertFile = (path, message) => strictEqual(existsSync(path), true, message);
-const stamp = (target) => readFileSync(join(target, '.codex/fable-skills-version'), 'utf8');
+const stamp = (target) => readFileSync(join(target, '.codex/codex-frontend-skills-version'), 'utf8');
 
 // Fresh Tailwind install preserves consumer AGENTS.md and installs no other-agent files.
 const tailwind = join(sandbox, 'tailwind');
@@ -52,5 +52,26 @@ mkdirSync(switched, { recursive: true });
 run(switched, '--styling', 'tailwind', '--force');
 strictEqual(/WARNING: old profile skills remain/.test(run(switched, '--styling', 'minimal')), true, 'profile switch must disclose leftovers');
 
-console.log('OK  Codex install matrix: profiles, merge, customization, and switch warning');
+// Existing installations keep consumer text while their legacy managed block
+// is migrated to the Codex-native product identifier.
+const legacy = join(sandbox, 'legacy');
+mkdirSync(join(legacy, '.codex'), { recursive: true });
+writeFileSync(join(legacy, 'AGENTS.md'), [
+  '# Consumer rules',
+  '',
+  '<!-- fable-skills:start — managed by install-codex.sh -->',
+  'old managed content',
+  '<!-- fable-skills:end -->',
+  '',
+  'Keep this consumer text.',
+  '',
+].join('\n'));
+writeFileSync(join(legacy, '.codex/fable-skills-version'), 'version: legacy\n');
+run(legacy, '--styling', 'css-modules', '--force');
+const migrated = readFileSync(join(legacy, 'AGENTS.md'), 'utf8');
+strictEqual(migrated.includes('<!-- codex-frontend-skills:start'), true, 'legacy block should migrate');
+strictEqual(migrated.includes('<!-- fable-skills:start'), false, 'legacy marker should be retired');
+strictEqual(migrated.includes('Keep this consumer text.'), true, 'migration must preserve consumer guidance');
+assertFile(join(legacy, '.codex/codex-frontend-skills-version'), 'migration should write the canonical stamp');
 
+console.log('OK  Codex install matrix: profiles, merge, customization, and switch warning');

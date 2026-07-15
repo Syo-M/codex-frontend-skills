@@ -20,7 +20,8 @@ import { execFileSync } from 'node:child_process';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
-const outputRoot = join(root, 'plugins', 'fable-frontend');
+const outputRoot = join(root, 'plugins', 'codex-frontend-skills');
+const legacyOutputRoot = join(root, 'plugins', 'fable-frontend');
 const failures = [];
 
 const version = readFileSync(join(root, 'CHANGELOG.md'), 'utf8')
@@ -28,7 +29,7 @@ const version = readFileSync(join(root, 'CHANGELOG.md'), 'utf8')
 if (!version) throw new Error('Cannot read a semver version from CHANGELOG.md');
 
 const manifest = {
-  name: 'fable-frontend',
+  name: 'codex-frontend-skills',
   version,
   description:
     'Codex-native frontend workflows for React, Next.js, Vite, Astro, accessibility, security, and testing.',
@@ -41,7 +42,7 @@ const manifest = {
   keywords: ['frontend', 'react', 'nextjs', 'astro', 'security', 'a11y', 'testing'],
   skills: './skills/',
   interface: {
-    displayName: 'Fable Frontend Rules',
+    displayName: 'Codex Frontend Skills',
     shortDescription: 'Frontend implementation, review, and testing workflows',
     longDescription:
       'Reusable Codex skills for frontend architecture, implementation, accessibility, security, testing, and pre-ship verification.',
@@ -49,9 +50,9 @@ const manifest = {
     category: 'Developer Tools',
     capabilities: [],
     defaultPrompt: [
-      'Build this frontend change using the relevant Fable skills.',
+      'Build this frontend change using the relevant Codex Frontend Skills.',
       'Review this frontend change for security and accessibility.',
-      'Run the Fable pre-ship verification workflow.',
+      'Run the Codex Frontend Skills pre-ship verification workflow.',
     ],
   },
 };
@@ -93,7 +94,13 @@ writeOrCheck(
 // intermediate; doing so can make both generated trees stale in the same way
 // while --check incorrectly reports the plugin as fresh. Generate an isolated
 // Codex distribution directly from authoritative sources for every build/check.
-const generatedRoot = mkdtempSync(join(tmpdir(), 'fable-codex-plugin-'));
+if (check && existsSync(legacyOutputRoot)) {
+  failures.push('plugins/fable-frontend is a retired plugin directory; rebuild to migrate it');
+} else if (!check) {
+  rmSync(legacyOutputRoot, { recursive: true, force: true });
+}
+
+const generatedRoot = mkdtempSync(join(tmpdir(), 'codex-frontend-skills-plugin-'));
 try {
   execFileSync(
     'node',
@@ -112,6 +119,6 @@ if (check && failures.length > 0) {
 
 console.log(
   check
-    ? `OK  Codex plugin is fresh (fable-frontend v${version})`
-    : `OK  Codex plugin generated (fable-frontend v${version})`,
+    ? `OK  Codex plugin is fresh (codex-frontend-skills v${version})`
+    : `OK  Codex plugin generated (codex-frontend-skills v${version})`,
 );
