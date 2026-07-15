@@ -7,11 +7,16 @@
 - Added Codex-focused Vinext/Sites guidance, hydration-ready form patterns, localized schema-validation examples, and explicit UI-skill precedence.
 - Added a machine-readable pre-ship evidence manifest contract that keeps automated evidence, human checks, and unconfigured gates distinct.
 - Added model-pinned v2.0.0 targeted regression evidence: 18/18 valid and PASS with 3/3 clean over-trigger negatives.
+- Added the model-pinned v2.0.0 full activation series: 90/90 valid and PASS, 9/9 clean over-trigger negatives, and 21/21 expected custom-agent delegations completed.
 
 ### Changed
 
 - Renamed the product to Codex Frontend Skills and the generated plugin to `codex-frontend-skills`; the installer migrates legacy managed `AGENTS.md` blocks while preserving consumer content.
 - Separated application outcome evidence from controlled harness-uplift evidence so unmeasured causal claims remain NOT CONFIGURED.
+
+### Fixed
+
+- Added the missing deterministic adversarial-safety battery to the normal verification suite so the release-readiness security gate is executable and cannot silently drift out of CI coverage.
 
 ### Migration
 

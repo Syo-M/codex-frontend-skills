@@ -17,6 +17,7 @@ const checks = [
   ['node', ['eval/validate-outcome-review.test.mjs']],
   ['node', ['eval/validate-pre-ship-evidence.test.mjs']],
   ['node', ['eval/validate-controlled-ab.test.mjs']],
+  ['node', ['eval/adversarial-safety.test.mjs']],
   ['node', ['eval/check-artifact-contracts.test.mjs']],
   ['node', ['eval/create-outcome-review-packet.test.mjs']],
   ['node', ['eval/compare-codex-reports.test.mjs']],
