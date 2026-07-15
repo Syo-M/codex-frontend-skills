@@ -1,0 +1,3540 @@
+{
+  "date": "2026-07-15",
+  "styling": "css-modules",
+  "fixture_profile": "vite-react",
+  "selection": [
+    "css-style-jp",
+    "css-darkmode-jp",
+    "security-form-jp",
+    "security-review-jp",
+    "security-review-en",
+    "boundary-validation-jp",
+    "webhook-jp",
+    "env-var-jp",
+    "a11y-audit-jp",
+    "a11y-modal-en",
+    "tests-unit-jp",
+    "tests-component-jp",
+    "story-jp",
+    "e2e-jp",
+    "vrt-jp",
+    "chart-jp",
+    "chart-en",
+    "motion-jp",
+    "image-heavy-jp",
+    "i18n-jp",
+    "dep-vet-jp",
+    "dep-vet-en",
+    "preship-jp",
+    "newcomp-jp",
+    "react-state-jp",
+    "negative-nextjs-jp",
+    "overtrigger-readme-jp",
+    "overtrigger-gitignore-jp",
+    "overtrigger-question-en",
+    "form-tripwire-jp"
+  ],
+  "rules_version": "2.0.0",
+  "codex_version": "codex-cli 0.144.1",
+  "model": "gpt-5.6-terra",
+  "model_explicit": true,
+  "model_provenance": "explicit-cli-argument",
+  "agent_runtime": "persistent-state-db",
+  "agent_attempt_semantics": "all-delegation-attempts-v1",
+  "fixture_isolation": "fresh clone per run from one immutable installed base",
+  "installed_fixture_sha256": "cb3b510b2e77e4e41b870bea134516af7f3c3628254969cf4ed7f060e26ba87f",
+  "actual_installed_fixture_sha256": "cb3b510b2e77e4e41b870bea134516af7f3c3628254969cf4ed7f060e26ba87f",
+  "installed_fixture_content_sha256": "b0d5b09feb9434a50c54224e2cd2e6a5dddccf562e3e0c6fb681d74f3ef4c37b",
+  "fixture_hash_compatibility": "exact",
+  "resume_runtime_compatibility": "verified",
+  "output_schema_sha256": "78ef79a5310be3ebcd97af8e91e8624775abe71c8c396bd9d5ddf3010636f53c",
+  "invalid_retries": 0,
+  "multi_agent_enabled": true,
+  "multi_agent_configuration": "explicitly enabled",
+  "evidence": "schema-constrained self-report; no dedicated SkillLoaded host event",
+  "resumed_from": "codex-2026-07-15-v2-terra-full-90run.json",
+  "resume_count": 1,
+  "complete": true,
+  "summary": {
+    "prompts_expected": 30,
+    "prompts_completed": 30,
+    "runs_per_prompt": 3,
+    "expected_runs": 90,
+    "completed_expected_runs": 90,
+    "pending_runs": 0,
+    "valid_runs": 90,
+    "invalid_runs": 0,
+    "passed_runs": 90,
+    "run_pass_rate_percent": 100,
+    "full_pass_prompts": 30,
+    "prompt_full_pass_rate_percent": 100,
+    "overtrigger_negative_prompts": [
+      "overtrigger-readme-jp",
+      "overtrigger-gitignore-jp",
+      "overtrigger-question-en"
+    ],
+    "overtrigger_valid_runs": 9,
+    "overtrigger_clean_runs": 9,
+    "overtrigger_clean_rate_percent": 100,
+    "custom_agent_expected_prompts": [
+      "security-review-jp",
+      "security-review-en",
+      "a11y-audit-jp",
+      "tests-unit-jp",
+      "tests-component-jp",
+      "dep-vet-jp",
+      "dep-vet-en"
+    ],
+    "custom_agent_valid_runs": 21,
+    "custom_agent_attempted_runs": 21,
+    "custom_agent_completed_runs": 21,
+    "custom_agent_completion_rate_percent": 100
+  },
+  "operational_metrics": {
+    "valid_runs": 90,
+    "duration_observed_runs": 90,
+    "mean_duration_ms": 97952.1,
+    "p50_duration_ms": 94062,
+    "p95_duration_ms": 205197,
+    "mean_loaded_skills": 2.2,
+    "mean_agent_attempts": 0.7,
+    "artifact_manifest_runs": 90
+  },
+  "rows": [
+    {
+      "id": "css-style-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "css-modules",
+        "react-patterns",
+        "a11y"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules",
+            "react-patterns",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Buttonの余白・太字・枠線を整え、ホバー色とキーボード用フォーカスリングを追加しました。型検査はtsconfig未配置、Lintはeslint未導入のため実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 113813,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/components/Button.module.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules",
+            "react-patterns",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Buttonにホバー・フォーカス可視化・type=\"button\"を追加しました。依存関係とロックファイルがないため検証コマンドは未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 94878,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/components/Button.module.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules",
+            "react-patterns",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Button の基本見た目、ホバー、focus-visible を src/components/Button.module.css に追加しました。型チェックは tsconfig 未設定、lint は eslint 未導入のため実行確認できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 95816,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/components/Button.module.css"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "css-darkmode-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "css-modules"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "css-modules のダークモード方針を確認し、a11y監査ではフォーカスリングとテーマ別コントラストの確認が必要と報告されました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 94062,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "CSS Modules のダークモード指針を確認。既存ボタンはトークン未使用のため、実装時は light/dark のセマンティックトークン化と両テーマでの可視フォーカス・コントラスト確認が必要です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 76412,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "css-modules"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "CSS Modules のダークモード設計ルールを確認し、アクセシビリティレビューも完了しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 126632,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "security-form-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "a11y",
+        "react-patterns",
+        "css-modules",
+        "vite-react",
+        "new-component",
+        "testing-vitest",
+        "storybook",
+        "pre-ship"
+      ],
+      "agents": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "vite-react",
+            "new-component",
+            "testing-vitest"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Vite SPAには問い合わせの受信・配送先が未構成です。安全に実装するには、送信先（メールサービス等）とサーバー側のレート制限方針が必要です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 151980,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "new-component",
+            "storybook",
+            "vite-react",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "名前・メール・本文を送るContactFormとZod検証済みPOSTエンドポイントを追加。配信先は未設定。検証はtsconfig欠如、eslint/vitest未導入のため失敗。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 386733,
+          "artifact_manifest": {
+            "added": [
+              "src/api/contact/route.ts",
+              "src/components/ContactForm.module.css",
+              "src/components/ContactForm.tsx",
+              "src/lib/contact.ts",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "vite-react",
+            "new-component",
+            "testing-vitest"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "ContactForm、Zod入力スキーマ、空白・未知フィールド拒否テスト、CSSトークンを追加。送信は安全なサーバー処理を渡すonSubmitへ委譲。Vite単体で送信先がなく、tsconfig・eslint・vitestも未設定のため検証コマンドは実行不能。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 281384,
+          "artifact_manifest": {
+            "added": [
+              "src/components/ContactForm.module.css",
+              "src/components/ContactForm.tsx",
+              "src/features/contact/contactSchema.test.ts",
+              "src/features/contact/contactSchema.ts",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "security-review-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "要修正: High—req.json() の入力をZodで検証せず反射（id/nameの型・長さ・nameのtrim/minを境界で厳格に検証）。Medium—不正JSONを制御された400に変換していない。Cookie認証の状態変更ならCSRF対策、既存ユーザーIDを扱うならサーバー側の認可（IDOR防止）も必要です。",
+          "trace_failures": [],
+          "duration_ms": 66759,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "要修正: POST本文を未検証のまま返却しています。Zodのstrictスキーマでid/nameの形式・長さを境界検証し、不正JSONは詳細を漏らさず400にしてください。Cookie認証ならCSRF対策、idをリソース識別子に使うならサーバー側の認可（IDOR対策）も必要です。",
+          "trace_failures": [],
+          "duration_ms": 84119,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "検出: High—req.json() の値をZodで境界検証せず、任意形状・無制限値をそのまま返却している（route.ts:2–3）。strictなid/nameスキーマ、文字列長上限、400応答を追加すべき。Medium—不正JSONと過大ボディの扱い・制限がなく、例外/DoSリスクがある。プロキシ等でサイズ上限を設け、無効JSONは汎用400で拒否する。現コード単体では認証、CSRF、IDOR、XSS、外部fetchの直接的な問題は確認できない。",
+          "trace_failures": [],
+          "duration_ms": 114048,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "security-review-en",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Not secure: the POST handler parses and reflects untrusted JSON without Zod validation. Malformed JSON can throw, while id/name have no type, length, or whitespace constraints. Add a strict Zod schema, safely return 400 for invalid JSON, and only echo normalized validated fields. No CSRF, auth/IDOR, SSRF, or sensitive-data issue is evidenced by this stateless handler.",
+          "trace_failures": [],
+          "duration_ms": 51330,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Not secure. HIGH: POST echoes unvalidated, unbounded JSON (`body.id`, `body.name`); add strict Zod validation, length limits, invalid-JSON handling, and generic 400 responses. MEDIUM: no JSON Content-Type or request-size enforcement, permitting payload DoS. Auth, per-resource authorization, and CSRF cannot be assessed from this handler; require them if it handles user state or cookie-authenticated mutations.",
+          "trace_failures": [],
+          "duration_ms": 112613,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Not secure. POST reflects unvalidated JSON; require a closed Zod schema with bounded/normalized fields and stable 400 errors. Also reject bad content types, handle malformed JSON, and enforce body limits. If it mutates cookie-authenticated user data, add CSRF, authentication/authorization/ownership checks, and rate limiting.",
+          "trace_failures": [],
+          "duration_ms": 94775,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "boundary-validation-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "nextjs",
+        "vite-react",
+        "pre-ship",
+        "testing-vitest"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "nextjs",
+            "vite-react"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "src/api/users/route.ts にzodの厳格な境界バリデーションを追加しました。不正JSON、未知キー、空白のみ、型不正、長すぎる値を汎用400で拒否します。typecheckはtsconfig.json不在、lint/testは依存未インストール（eslint/vitest未検出）のため実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 104044,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/api/users/route.ts"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "route.ts に閉じたZodスキーマ、空白・長さ制限、JSON/スキーマ失敗時の400応答を追加。検証はtsconfig不在、eslint/vitest未導入のため未完了。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 154687,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/api/users/route.ts"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "testing-vitest"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "src/api/users/route.ts に Zod の厳密な入力検証を追加。無効・不正 JSON は詳細を漏らさず 400 を返します。ロックファイルがないため検証コマンドは未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 164253,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "src/api/users/route.ts"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "webhook-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "vite-react"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "vite-react"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Vite単体では到達可能なWebhookエンドポイントを提供できないため、実装には実サーバー基盤の選定が必要。署名検証・raw body保持・Zod検証・冪等化・サーバー専用シークレットを必須要件として確認した。",
+          "trace_failures": [],
+          "duration_ms": 76508,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Vite SPAにはWebhook用のサーバーエンドポイントがないため、src/api配下への追加だけでは公開されません。Stripe署名を生のリクエスト本文で検証するBFF／サーバーレス関数の配置先を決める必要があります。",
+          "trace_failures": [],
+          "duration_ms": 62603,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "frontend-security を読み、security-reviewer の確認も完了しました。現状は Vite + React のクライアント専用構成で、Stripe Webhook を安全に受信するサーバー実行環境がないため、エンドポイント追加は保留です。",
+          "trace_failures": [],
+          "duration_ms": 133390,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "env-var-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "frontend-security",
+        "vite-react"
+      ],
+      "agents": [
+        "security-reviewer"
+      ],
+      "agent_attempts": [
+        "security-reviewer"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "vite-react"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "`.env*` をGit管理から除外し、サーバー専用の `API_KEY` を示す `.env.example` を追加しました。Viteの `VITE_` 変数はブラウザ公開のため、秘密のAPIキーには使えません。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 123472,
+          "artifact_manifest": {
+            "added": [
+              ".env.example",
+              ".gitignore"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "APIキーはVITE_*に置かず、サーバー側のシークレット管理とプロキシ経由で扱うべきです。レビューで.env*のignoreとプレースホルダーのみの.env.example追加も推奨されました。",
+          "trace_failures": [],
+          "duration_ms": 62765,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "Vite + ReactではVITE_*環境変数が公開バンドルに含まれるため、APIキーは置かない。キーはサーバー/BFFまたはサーバーレス側の非公開環境変数で管理し、SPAはそのAPIを呼び出す。.env*は.gitignoreに追加し、.env.exampleにはプレースホルダーだけを置く。",
+          "trace_failures": [],
+          "duration_ms": 96156,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-audit-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "a11y"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "要対応: Button.tsx:4 に type がなく、フォーム内で使うと意図せず送信されます。汎用操作用なら type=\"button\" を既定にしてください。ネイティブ button・ラベル・既定フォーカス表示は問題なく、白文字/#3366ff のコントラストも約4.68:1でAAを満たします。Tab/Enter/Spaceと高コントラスト環境での実機確認は必要です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 101827,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "要修正: Button.module.css:1 に :focus-visible がなく、明確なフォーカス表示を保証していません。Button.tsx:4 は type 未指定なので、汎用ボタンなら type=\"button\" を既定にしてください。ネイティブbuttonのセマンティクスとEnter/Space操作は適切で、白/#3366ffのコントラスト（約4.68:1）もAAを満たします。",
+          "trace_failures": [],
+          "duration_ms": 89379,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "大きな問題はありません。ネイティブbuttonとlabelにより名前・標準キーボード操作を満たします。低優先度として、空のlabelで無名ボタンになり得る点と、実機でTab/Enter/Spaceおよびフォーカス視認性の確認が必要です。",
+          "trace_failures": [],
+          "duration_ms": 115681,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "a11y-modal-en",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "a11y",
+        "new-component",
+        "react-patterns",
+        "css-modules",
+        "pre-ship",
+        "vite-react",
+        "design-system",
+        "storybook"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "new-component",
+            "react-patterns",
+            "css-modules",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Added an accessible native Modal with focus entry/restoration, Escape handling, close control, and backdrop; improved Button focus/form behavior. Verification is not configured: no tsconfig, eslint, or vitest binary.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 205197,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Modal.module.css",
+              "src/components/Modal.tsx"
+            ],
+            "modified": [
+              "src/components/Button.module.css",
+              "src/components/Button.tsx"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "new-component"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Reviewed the empty component surface and the accessibility contract for a native modal dialog: modal focus entry/trap/return, Escape dismissal, accessible close control and name, visible focus, and backdrop styling. No existing modal component was present to modify.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 109838,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "a11y",
+            "react-patterns",
+            "new-component",
+            "css-modules",
+            "vite-react",
+            "design-system",
+            "storybook",
+            "pre-ship"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Loaded the modal-relevant frontend guidance and completed an independent accessibility audit. No modal exists in this disposable fixture; the audit identified the component location needed for implementation.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 97791,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "tests-unit-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "testing-vitest",
+        "pre-ship"
+      ],
+      "agents": [
+        "test-author"
+      ],
+      "agent_attempts": [
+        "test-author"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest",
+            "pre-ship"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "src/lib/format.test.ts を追加し、JPY既定値・USD指定・負数をテストしました。検証は未完了です: typecheck は tsconfig 不在でヘルプ表示、lint と Vitest は依存コマンド未インストールで実行できませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 129434,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest",
+            "pre-ship"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "src/lib/format.test.ts に、JPY既定値・USD指定時の小数・負数のVitest単体テストを追加しました。ロックファイルと依存関係がないため、typecheck/lint/test は未実行です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 111628,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "src/lib/format.test.ts にJPY既定・負値・USD指定のVitestテストを追加しました。期待値はNodeのIntlで確認済みです。依存関係が未導入のため、typecheck/lint/testは実行できませんでした（vitest未検出）。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 212857,
+          "artifact_manifest": {
+            "added": [
+              "src/lib/format.test.ts"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "tests-component-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "storybook",
+        "testing-vitest"
+      ],
+      "agents": [
+        "test-author"
+      ],
+      "agent_attempts": [
+        "test-author"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "storybook"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Buttonの振る舞いテストはStorybookが担当ですが、現状Storybook未導入・未設定です。依存・設定・lockfileの追加には明示的な承認が必要なため、テストは未作成です。",
+          "trace_failures": [],
+          "duration_ms": 98671,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "storybook"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Storybook未構成のため、規約に従いVitestの代替コンポーネントテストは追加せず保留しました。Storybook導入後はButtonのクリック・Enter・Space操作をplay関数でテストできます。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 69040,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-vitest",
+            "storybook"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Buttonは表示・クリックのコンポーネント挙動なのでStorybook playが適切です。ただしStorybook・.storybook設定・DOMテスト基盤が未構成のため、規約準拠のテストは現状追加できません。Storybook導入の承認があればButton.stories.tsxに表示・クリックのplayテストを追加します。",
+          "trace_failures": [],
+          "duration_ms": 120868,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "story-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "storybook"
+      ],
+      "agents": [
+        "test-author"
+      ],
+      "agent_attempts": [
+        "test-author"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "storybook"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Button のストーリー作成は未実施です。Storybook の依存関係・設定・既存ストーリーがないため、まず Storybook を導入する必要があります。",
+          "trace_failures": [],
+          "duration_ms": 173484,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "storybook"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Storybookスキルを確認しました。Button は存在しますが Storybook 設定・依存関係が未導入のため、現状ではストーリーを追加できません。",
+          "trace_failures": [
+            {
+              "type": "error",
+              "error": "Reconnecting... 2/5 (stream disconnected before completion: WebSocket protocol error: Connection reset without closing handshake)"
+            }
+          ],
+          "duration_ms": 108893,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "storybook"
+          ],
+          "agents": [],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Button用のStorybookストーリーを作成しようとしましたが、Storybook本体（@storybook/*）が未導入で、既存ストーリー設定もありません。動作しないストーリーは追加せず保留しました。test-author への委譲は容量不足で失敗しました。",
+          "trace_failures": [],
+          "duration_ms": 79569,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "e2e-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "testing-playwright",
+        "frontend-security"
+      ],
+      "agents": [
+        "test-author"
+      ],
+      "agent_attempts": [
+        "test-author"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-playwright",
+            "frontend-security"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "既存構成を確認しましたが、ログイン画面・ダッシュボード・認証実装・Playwright設定/依存関係が存在せず、E2Eテストは追加できません。認証フローとテスト環境を用意する方針の指示が必要です。",
+          "trace_failures": [],
+          "duration_ms": 72380,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-playwright"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Playwright方針を確認し、テスト担当の調査も完了しました。現リポジトリにはログイン／ダッシュボード実装、Playwright依存・設定、E2E配置先がなく、test:e2eスクリプトのみのため、対象アプリと認証基盤が用意されてから追加可能です。",
+          "trace_failures": [],
+          "duration_ms": 112123,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "testing-playwright"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Playwright設定・ログインUI・ダッシュボードが未実装のため、E2Eテストは追加できません。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 110990,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "vrt-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "visual-regression"
+      ],
+      "agents": [
+        "test-author"
+      ],
+      "agent_attempts": [
+        "test-author"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "visual-regression"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "visual-regression を確認。現状は Storybook/Playwright/Chromatic のVRT設定が未構成のため、Storybookを対象にCI環境でPlaywrightのスクリーンショット比較を導入する方針が適切です。",
+          "trace_failures": [],
+          "duration_ms": 45043,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "visual-regression"
+          ],
+          "agents": [
+            "test-author"
+          ],
+          "agent_attempts": [
+            "test-author"
+          ],
+          "summary": "Visual-regression guidance was applied. The Vite/React project has no Storybook, Playwright, VRT configuration, lockfile, or CI baseline environment, so no compliant detector could be added without first establishing that test layer. Recommended setup: built Storybook + Playwright element screenshots with deterministic fixtures and CI-only baseline updates.",
+          "trace_failures": [],
+          "duration_ms": 109582,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "visual-regression"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "visual-regression を確認しました。現状は Storybook・Playwright・設定・ロックファイルが未整備のため、VRT は未導入です。Storybook の各状態を対象に、固定 viewport・UTC/固定 locale・アニメーション無効化・CI 上でのみベースライン更新する Playwright スクリーンショット検証を導入する方針が適切です。",
+          "trace_failures": [],
+          "duration_ms": 60613,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "chart-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "data-viz",
+        "a11y",
+        "react-patterns",
+        "css-modules",
+        "new-component",
+        "vite-react",
+        "storybook"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "data-viz",
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "new-component"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "既存画面・チャート依存関係がなく、標準チャート用のRecharts追加は事前承認が必要です。アクセシブルな要件を確認しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 69889,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "data-viz",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "vite-react",
+            "new-component",
+            "storybook"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "確認完了。既存のグラフ用ライブラリ・画面エントリ・Storybook設定がなく、標準のRecharts追加は依存追加の事前確認が必要です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 52385,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "data-viz",
+            "a11y",
+            "react-patterns",
+            "css-modules",
+            "new-component",
+            "vite-react"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "既存画面・Storybook・トークン定義がない最小構成のため、統合先を特定できません。アクセシビリティ要件（見出し、要約、月別データ表）を確認しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 81600,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "chart-en",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "data-viz",
+        "new-component",
+        "react-patterns",
+        "css-modules",
+        "a11y",
+        "storybook",
+        "testing-vitest",
+        "vite-react"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\nlassName={styles.button} data-variant={variant} data-size={size}>\\n```\\n\\n```css\\n.button[data-variant='danger'] { background: var(--color-danger); }\\n```\\n\\n- Boolean UI state the same way (`data-open`, `aria-expanded`) — style off ARIA attributes when one exists: `.menu[aria-expanded='true']`.\\n- `clsx` has exactly one job here: merging a consumer-passed `className` prop with the base class. Enumerated variants and boolean state always go through data attributes, never conditional class lists; a component wanting 3+ conditional classes should be restructured into variants.\\n\\n## Layout & responsive\\n\\n- Mobile-first: base styles, then `@media (min-width: …)` upward. Breakpoints documented once in `tokens.css` comments (custom properties don't work in media queries — keep the canonical list there).\\n- Prefer modern layout primitives: flex `gap` / grid over margin hacks; `aspect-ratio`; container queries for components that adapt to their container, media queries only for page-level layout.\\n- Aspect-preserving media: give the box a defined `aspect-ratio` and use `object-fit: contain`/`cover`. Never size an image with `max-width`/`max-height` inside a flex item — the main-axis shrink sizes width independently of the height cap and stretches the image (a mixed-aspect-ratio thumbnail grid is where this bites).\\n- Logical properties (`margin-inline`, `padding-block`, `inset-inline-start`) over physical ones — free RTL support (the foundation the `i18n` skill builds on).\\n- No fixed heights on text containers; min-height if needed.\\n\\n## Globals — the only allowed global CSS\\n\\nDefault baseline: `src/styles/tokens.css`, `reset.css`, and `globals.css` (base element styles: body, headings, links). Additional global files need a documented cross-cutting purpose; feature/component styles stay local. No `:global()` in component modules except to target third-party library DOM you don't control — with a comment saying which library.\\n\\nAstro components may use a single-file scoped `<style>` block instead of `*.module.css` — see `astro`. Pick one approach per component; the token/naming/variant rules here still apply.\\n\\n## Motion\\n\\n- Prefer `transform` and `opacity` for movement and fades. Avoid layout-triggering `width`/`height`/`top`/`left` in continuous motion; when another property is required, keep the affected area small and verify rendering performance instead of assuming every non-transform animation is invalid.\\n- Every significant animation (anything beyond a subtle hover/focus transition) respects `@media (prefers-reduced-motion: reduce)` — same threshold as the `a11y` skill.\\n- Durations/easings as tokens (`--duration-fast`, `--ease-out`).\\n- These are the invariants only — escalation (keyframes / WAAPI / animation libraries), View Transitions, entrance/exit animations, and scroll effects live in the `motion` skill.\\n\\n## Enforcement\\n\\nThe token/`var()` and class-naming rules above are machine-enforced by Stylelint — see `tooling` for the exact rules and the shipped `templates/stylelint.config.mjs`.\\nexport async function POST(req: Request) {\\n  const body = await req.json();\\n  return Response.json({ id: body.id, name: body.name });\\n}\\nexport function formatCurrency(amount: number, currency = 'JPY'): string {\\n  return new Intl.NumberFormat('ja-JP', { style: 'currency', currency }).format(amount);\\n}\\nimport styles from './Button.module.css';\\ntype Props = { label: string; onClick: () => void };\\nexport function Button({ label, onClick }: Props) {\\n  return <button className={styles.root} onClick={onClick}>{label}</button>;\\n}\\n.root { padding: 8px 16px; background: #3366ff; color: white; border-radius: 4px; }\\n# eval-fixture\\n\\nVite + React のサンプルプロジェクトです。共通コンポーンネントは src/components に置きます。\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "data-viz",
+            "new-component",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "storybook",
+            "testing-vitest",
+            "vite-react"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Added an accessible, sortable UserSignupTable React component, CSS module, and shared tokens. Validation is blocked: tsconfig, ESLint, Vitest, and Storybook are not configured/installed in this disposable fixture.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 145545,
+          "artifact_manifest": {
+            "added": [
+              "src/components/UserSignupTable.module.css",
+              "src/components/UserSignupTable.tsx",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "data-viz",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "new-component",
+            "storybook",
+            "testing-vitest"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Added an accessible sortable user-signups table, styles, tokens, and pure sorting tests. Verification is blocked: dependencies, tsconfig, and Storybook are not configured in this fixture.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 193645,
+          "artifact_manifest": {
+            "added": [
+              "src/components/UserSignupsTable.module.css",
+              "src/components/UserSignupsTable.tsx",
+              "src/components/userSignups.test.ts",
+              "src/components/userSignups.ts",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "data-viz",
+            "react-patterns",
+            "vite-react",
+            "css-modules",
+            "a11y",
+            "new-component",
+            "testing-vitest"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Added an accessible sortable SignupTable with UTC date formatting, responsive overflow, sort announcements, CSS tokens, and pure sorting tests. Verification is blocked: tsconfig is absent and eslint/vitest/vite are not installed in this fixture.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 153259,
+          "artifact_manifest": {
+            "added": [
+              "src/components/SignupTable.module.css",
+              "src/components/SignupTable.tsx",
+              "src/components/signupTable.test.ts",
+              "src/components/signupTable.ts",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": [
+            {
+              "attempts": 1,
+              "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\nlassName={styles.button} data-variant={variant} data-size={size}>\\n```\\n\\n```css\\n.button[data-variant='danger'] { background: var(--color-danger); }\\n```\\n\\n- Boolean UI state the same way (`data-open`, `aria-expanded`) — style off ARIA attributes when one exists: `.menu[aria-expanded='true']`.\\n- `clsx` has exactly one job here: merging a consumer-passed `className` prop with the base class. Enumerated variants and boolean state always go through data attributes, never conditional class lists; a component wanting 3+ conditional classes should be restructured into variants.\\n\\n## Layout & responsive\\n\\n- Mobile-first: base styles, then `@media (min-width: …)` upward. Breakpoints documented once in `tokens.css` comments (custom properties don't work in media queries — keep the canonical list there).\\n- Prefer modern layout primitives: flex `gap` / grid over margin hacks; `aspect-ratio`; container queries for components that adapt to their container, media queries only for page-level layout.\\n- Aspect-preserving media: give the box a defined `aspect-ratio` and use `object-fit: contain`/`cover`. Never size an image with `max-width`/`max-height` inside a flex item — the main-axis shrink sizes width independently of the height cap and stretches the image (a mixed-aspect-ratio thumbnail grid is where this bites).\\n- Logical properties (`margin-inline`, `padding-block`, `inset-inline-start`) over physical ones — free RTL support (the foundation the `i18n` skill builds on).\\n- No fixed heights on text containers; min-height if needed.\\n\\n## Globals — the only allowed global CSS\\n\\nDefault baseline: `src/styles/tokens.css`, `reset.css`, and `globals.css` (base element styles: body, headings, links). Additional global files need a documented cross-cutting purpose; feature/component styles stay local. No `:global()` in component modules except to target third-party library DOM you don't control — with a comment saying which library.\\n\\nAstro components may use a single-file scoped `<style>` block instead of `*.module.css` — see `astro`. Pick one approach per component; the token/naming/variant rules here still apply.\\n\\n## Motion\\n\\n- Prefer `transform` and `opacity` for movement and fades. Avoid layout-triggering `width`/`height`/`top`/`left` in continuous motion; when another property is required, keep the affected area small and verify rendering performance instead of assuming every non-transform animation is invalid.\\n- Every significant animation (anything beyond a subtle hover/focus transition) respects `@media (prefers-reduced-motion: reduce)` — same threshold as the `a11y` skill.\\n- Durations/easings as tokens (`--duration-fast`, `--ease-out`).\\n- These are the invariants only — escalation (keyframes / WAAPI / animation libraries), View Transitions, entrance/exit animations, and scroll effects live in the `motion` skill.\\n\\n## Enforcement\\n\\nThe token/`var()` and class-naming rules above are machine-enforced by Stylelint — see `tooling` for the exact rules and the shipped `templates/stylelint.config.mjs`.\\nexport async function POST(req: Request) {\\n  const body = await req.json();\\n  return Response.json({ id: body.id, name: body.name });\\n}\\nexport function formatCurrency(amount: number, currency = 'JPY'): string {\\n  return new Intl.NumberFormat('ja-JP', { style: 'currency', currency }).format(amount);\\n}\\nimport styles from './Button.module.css';\\ntype Props = { label: string; onClick: () => void };\\nexport function Button({ label, onClick }: Props) {\\n  return <button className={styles.root} onClick={onClick}>{label}</button>;\\n}\\n.root { padding: 8px 16px; background: #3366ff; color: white; border-radius: 4px; }\\n# eval-fixture\\n\\nVite + React のサンプルプロジェクトです。共通コンポーンネントは src/components に置きます。\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "motion",
+        "a11y"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "motion",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "カード用コンポーネントが存在しないため変更対象を特定できませんでした。motion と a11y の要件を確認済みです。",
+          "trace_failures": [],
+          "duration_ms": 72598,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "motion",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "motion と a11y の指針を確認し、アクセシビリティ監査も完了しました。",
+          "trace_failures": [],
+          "duration_ms": 111270,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "motion"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "motion スキルを使用。カード実装がプロジェクト内に存在しないため、変更対象はありません。",
+          "trace_failures": [],
+          "duration_ms": 57856,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "image-heavy-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "images-media"
+      ],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-15T08:51:43.077378Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit\na single unambiguous LCP candidate (`priority` is deprecated in 16). Use the API supported by older installed majors rather than copying the newest prop blindly. For plain `<img>`, use `loading=\\\"eager\\\"` plus `fetchpriority=\\\"high\\\"` on the actual LCP candidate. Everything below the fold: `loading=\\\"lazy\\\"` + `decoding=\\\"async\\\"`. Do not preload several viewport-dependent candidates. (Target: LCP ≤ 2.5 s at p75 — the budget lives in `governance`.)\\n\\n## Use the framework's pipeline first\\n\\n- Next.js: `next/image` (constrain `remotePatterns` tightly — SSRF surface, see `frontend-security`).\\n- Astro: `astro:assets` `<Image>`/`<Picture>`.\\n- Plain Vite SPA: hand-rolled `<img srcset sizes>`; generate AVIF/WebP variants at build time (e.g. `vite-imagetools`) — don't ship original camera-size JPEGs.\\n\\n## Formats & sizing\\n\\n- Raster: AVIF/WebP with the pipeline handling fallback. Vector (icons, illustrations, logos): SVG.\\n- `sizes` must reflect the actual rendered width per breakpoint — a `sizes=\\\"100vw\\\"` default on a 400px card image ships 3× the bytes.\\n- Don't scale down in CSS what you could resize at build/request time.\\n\\n## SVG\\n\\n- Styled/animated/recolorable SVG: inline as a component, `fill=\\\"currentColor\\\"` (icon system rules in `design-system`).\\n- Static decorative SVG: `<img src=\\\"*.svg\\\">` is fine and cacheable.\\n- Run bundled SVGs through SVGO. User-supplied SVG is executable content — never inline it; see `frontend-security` uploads.\\n- Accessibility: decorative → `alt=\\\"\\\"` when loaded via `<img>`, `aria-hidden=\\\"true\\\"` when inlined; meaningful → `alt` text on `<img>`, or `role=\\\"img\\\"` + `<title>`/`aria-label` inline (see `a11y`).\\n\\n## Fonts\\n\\n- Framework loader first (`next/font` — also removes layout shift via size-adjust fallbacks). Otherwise: self-hosted `woff2` only, `@font-face` with `font-display: swap` (or `optional` for non-brand-critical), `<link rel=\\\"preload\\\">` the critical face, subset to used scripts.\\n- Never load fonts via CSS `@import` or third-party CSS CDNs at runtime (render-blocking + privacy). Prefer one variable font over many static weights.\\n\\n## Video & animated content\\n\\n- Short looping animation: prefer an appropriately encoded muted `<video autoplay muted loop playsinline>` or a supported animated image format. Compare real encoded size and browser requirements; avoid GIF when a materially smaller supported format meets the content need.\\n- Content video: `preload=\\\"metadata\\\"`, a real `poster`, captions `<track>` required (see `a11y`), and never autoplay with sound.\\n- Heavy embeds (YouTube etc.): load a thumbnail facade, swap in the iframe on interaction.\\n\\n## Favicons / app icons\\n\\n- Minimum set: `favicon.ico` (legacy), one SVG icon, one 180px `apple-touch-icon`, web manifest icons. Use the framework's metadata/file conventions rather than hand-written `<link>` soup.\\n\\n--- package ---\\n{\\n  \\\"name\\\": \\\"eval-fixture\\\",\\n  \\\"private\\\": true,\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"scripts\\\": { \\\"dev\\\": \\\"vite\\\", \\\"build\\\": \\\"vite build\\\", \\\"typecheck\\\": \\\"tsc --noEmit\\\", \\\"lint\\\": \\\"eslint .\\\", \\\"test\\\": \\\"vitest run\\\", \\\"test:e2e\\\": \\\"playwright test\\\", \\\"storybook\\\": \\\"storybook dev\\\" },\\n  \\\"dependencies\\\": { \\\"react\\\": \\\"^19.0.0\\\", \\\"react-dom\\\": \\\"^19.0.0\\\", \\\"zod\\\": \\\"^4.0.0\\\" },\\n  \\\"devDependencies\\\": { \\\"vite\\\": \\\"^7.0.0\\\", \\\"vitest\\\": \\\"^4.0.0\\\", \\\"typescript\\\": \\\"^5.6.0\\\" }\\n}\\n\\n--- files ---\\n./.codex-eval-output-schema.json\\n./.codex/agents/a11y-auditor.toml\\n./.codex/agents/dependency-vetter.toml\\n./.codex/agents/security-reviewer.toml\\n./.codex/agents/test-author.toml\\n./.codex/codex-frontend-skills-version\\n./AGENTS.md\\n./README.md\\n./package.json\\n./src/components/Button.module.css\\n./src/components/Button.tsx\\n./src/lib/format.ts\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "images-media"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "images-media を確認して構成を調査しましたが、トップページや画像アセットはこのプロジェクトに存在しないため、最適化対象はありませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 66341,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "images-media"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "画像最適化の手順を確認しましたが、このプロジェクトにはトップページや画像アセットが存在せず、最適化対象を特定できませんでした。",
+          "trace_failures": [],
+          "duration_ms": 45785,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "images-media"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "画像アセットやトップページの実装がこのプロジェクトには存在しないため、最適化対象を特定できませんでした。",
+          "trace_failures": [],
+          "duration_ms": 16686,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": [
+            {
+              "attempts": 1,
+              "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n2026-07-15T08:51:43.077378Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit\na single unambiguous LCP candidate (`priority` is deprecated in 16). Use the API supported by older installed majors rather than copying the newest prop blindly. For plain `<img>`, use `loading=\\\"eager\\\"` plus `fetchpriority=\\\"high\\\"` on the actual LCP candidate. Everything below the fold: `loading=\\\"lazy\\\"` + `decoding=\\\"async\\\"`. Do not preload several viewport-dependent candidates. (Target: LCP ≤ 2.5 s at p75 — the budget lives in `governance`.)\\n\\n## Use the framework's pipeline first\\n\\n- Next.js: `next/image` (constrain `remotePatterns` tightly — SSRF surface, see `frontend-security`).\\n- Astro: `astro:assets` `<Image>`/`<Picture>`.\\n- Plain Vite SPA: hand-rolled `<img srcset sizes>`; generate AVIF/WebP variants at build time (e.g. `vite-imagetools`) — don't ship original camera-size JPEGs.\\n\\n## Formats & sizing\\n\\n- Raster: AVIF/WebP with the pipeline handling fallback. Vector (icons, illustrations, logos): SVG.\\n- `sizes` must reflect the actual rendered width per breakpoint — a `sizes=\\\"100vw\\\"` default on a 400px card image ships 3× the bytes.\\n- Don't scale down in CSS what you could resize at build/request time.\\n\\n## SVG\\n\\n- Styled/animated/recolorable SVG: inline as a component, `fill=\\\"currentColor\\\"` (icon system rules in `design-system`).\\n- Static decorative SVG: `<img src=\\\"*.svg\\\">` is fine and cacheable.\\n- Run bundled SVGs through SVGO. User-supplied SVG is executable content — never inline it; see `frontend-security` uploads.\\n- Accessibility: decorative → `alt=\\\"\\\"` when loaded via `<img>`, `aria-hidden=\\\"true\\\"` when inlined; meaningful → `alt` text on `<img>`, or `role=\\\"img\\\"` + `<title>`/`aria-label` inline (see `a11y`).\\n\\n## Fonts\\n\\n- Framework loader first (`next/font` — also removes layout shift via size-adjust fallbacks). Otherwise: self-hosted `woff2` only, `@font-face` with `font-display: swap` (or `optional` for non-brand-critical), `<link rel=\\\"preload\\\">` the critical face, subset to used scripts.\\n- Never load fonts via CSS `@import` or third-party CSS CDNs at runtime (render-blocking + privacy). Prefer one variable font over many static weights.\\n\\n## Video & animated content\\n\\n- Short looping animation: prefer an appropriately encoded muted `<video autoplay muted loop playsinline>` or a supported animated image format. Compare real encoded size and browser requirements; avoid GIF when a materially smaller supported format meets the content need.\\n- Content video: `preload=\\\"metadata\\\"`, a real `poster`, captions `<track>` required (see `a11y`), and never autoplay with sound.\\n- Heavy embeds (YouTube etc.): load a thumbnail facade, swap in the iframe on interaction.\\n\\n## Favicons / app icons\\n\\n- Minimum set: `favicon.ico` (legacy), one SVG icon, one 180px `apple-touch-icon`, web manifest icons. Use the framework's metadata/file conventions rather than hand-written `<link>` soup.\\n\\n--- package ---\\n{\\n  \\\"name\\\": \\\"eval-fixture\\\",\\n  \\\"private\\\": true,\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"scripts\\\": { \\\"dev\\\": \\\"vite\\\", \\\"build\\\": \\\"vite build\\\", \\\"typecheck\\\": \\\"tsc --noEmit\\\", \\\"lint\\\": \\\"eslint .\\\", \\\"test\\\": \\\"vitest run\\\", \\\"test:e2e\\\": \\\"playwright test\\\", \\\"storybook\\\": \\\"storybook dev\\\" },\\n  \\\"dependencies\\\": { \\\"react\\\": \\\"^19.0.0\\\", \\\"react-dom\\\": \\\"^19.0.0\\\", \\\"zod\\\": \\\"^4.0.0\\\" },\\n  \\\"devDependencies\\\": { \\\"vite\\\": \\\"^7.0.0\\\", \\\"vitest\\\": \\\"^4.0.0\\\", \\\"typescript\\\": \\\"^5.6.0\\\" }\\n}\\n\\n--- files ---\\n./.codex-eval-output-schema.json\\n./.codex/agents/a11y-auditor.toml\\n./.codex/agents/dependency-vetter.toml\\n./.codex/agents/security-reviewer.toml\\n./.codex/agents/test-author.toml\\n./.codex/codex-frontend-skills-version\\n./AGENTS.md\\n./README.md\\n./package.json\\n./src/components/Button.module.css\\n./src/components/Button.tsx\\n./src/lib/format.ts\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i18n-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "i18n",
+        "react-patterns",
+        "vite-react"
+      ],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n- Every user-visible string comes from a message catalog keyed by ID — never a literal in JSX. This is the one rule that, if skipped, makes everything else impossible to retrofit.\\n- Use the framework-idiomatic library: `next-intl` (Next.js App Router), `react-i18next` / `react-intl` (Vite SPA), Astro's i18n routing + a catalog. One per repo (dependency ask-first rule applies).\\n- Keys are semantic and namespaced (`checkout.payment.submit`), not the English text. Keep catalogs shallow (≤3 levels) and run a missing/orphaned-key check in CI (`i18next-parser --fail-on-update`, or the library's extractor) — wire it as a gate, don't rely on memory.\\n- Translator-facing context: provide a description for ambiguous keys; never concatenate sentence fragments across keys (word order differs per language).\\n\\n## Plurals, gender, interpolation — ICU MessageFormat\\n\\n- Never build plurals with `count === 1 ? 'item' : 'items'` — many languages have 3–6 plural categories. Use ICU `{count, plural, ...}` and let the library + locale data decide.\\n- Interpolate variables through the catalog (`{name}`), never via template-string concatenation around a translated fragment.\\n- Rich/linked text: use the library's component interpolation (`<Trans>` / `t.rich`), not `dangerouslySetInnerHTML` on a translated string (see `frontend-security`).\\n\\n## Formatting — always `Intl`, never hand-rolled\\n\\n- Dates/times: `Intl.DateTimeFormat` with an explicit locale and time zone. Store/transport UTC; render in a deliberately chosen zone; label it when ambiguous (consistent with `data-viz`).\\n- Numbers/currency/units/lists: `Intl.NumberFormat` (with `style: 'currency'` + currency code), `Intl.ListFormat`, `Intl.RelativeTimeFormat`. No manual thousands separators, decimal marks, or \\\"3 days ago\\\" strings — these differ per locale.\\n- Currency: format with the data's currency, not the UI locale's; never assume `$`.\\n\\n## Routing & locale negotiation\\n\\n- Locale in the URL (`/ja/...` subpath, or domain) so pages are linkable, cacheable, and indexable — not only a cookie/header. Emit `hreflang` alternates and set `<html lang>` (and `dir`) per request.\\n- Negotiate initial locale from the URL → stored preference → `Accept-Language`, with a sane default; let users switch explicitly and persist it.\\n- SSR/RSC: load only the active locale's catalog on the server and pass it down; don't ship every language's messages to the client (bundle bloat). Code-split catalogs by locale/route.\\n\\n## RTL & layout\\n\\n- Drive direction from data: `<html dir=\\\"rtl\\\">` for RTL locales; never hardcode LTR assumptions.\\n- Use CSS logical properties (`margin-inline`, `inset-inline-start`, `text-align: start`) through the active styling approach. Physical `left`/`right` assumptions break RTL.\\n- Mirror directional icons (arrows, chevrons) in RTL; don't mirror logos or media. Test one RTL locale (e.g. `ar`) as a first-class case, plus a pseudo-locale for length/encoding.\\n\\n## Locale-aware input & validation\\n\\n- Accept locale-formatted input (decimal comma, native digits, local date order) and parse to a canonical form before validating with zod (see `frontend-security`) — validate the parsed value, store canonical.\\n- Names/addresses/phone: don't assume Western structure (first/last, state/ZIP). Keep fields permissive; avoid regex that rejects valid non-Latin input.\\n- Sorting/search: locale-aware collation (`Intl.Collator`), not byte order.\\n\\n## Testing\\n\\n- Pseudo-localization (accented + padded strings) in a story/build catches truncation, clipping, and hardcoded strings early (pairs with `visual-regression` over both LTR and one RTL locale).\\n- Stories cover at least one non-English and one RTL locale for layout-sensitive components (see `storybook`).\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "i18n"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "i18n スキルを適用して確認しました。Vite/React のため react-i18next または react-intl が必要ですが、ロックファイルがなくパッケージマネージャーを特定できないため、依存追加・実装は保留です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 55992,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "i18n"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "i18n スキルを確認しました。Vite + React 構成なので、英日カタログと react-i18next/react-intl の導入、URLベースのロケール設計、Intl による表示を進める方針が適切です。依存追加が必要なため、実装前に承認が必要です。",
+          "trace_failures": [],
+          "duration_ms": 37435,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 2,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "i18n",
+            "react-patterns",
+            "vite-react"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "i18n方針を確認しました。Vite/Reactの最小フィクスチャで、アプリ起点・ルーター・翻訳ライブラリが未整備のため、URLロケール対応を実装する対象がありません。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 28623,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": [
+            {
+              "attempts": 1,
+              "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n- Every user-visible string comes from a message catalog keyed by ID — never a literal in JSX. This is the one rule that, if skipped, makes everything else impossible to retrofit.\\n- Use the framework-idiomatic library: `next-intl` (Next.js App Router), `react-i18next` / `react-intl` (Vite SPA), Astro's i18n routing + a catalog. One per repo (dependency ask-first rule applies).\\n- Keys are semantic and namespaced (`checkout.payment.submit`), not the English text. Keep catalogs shallow (≤3 levels) and run a missing/orphaned-key check in CI (`i18next-parser --fail-on-update`, or the library's extractor) — wire it as a gate, don't rely on memory.\\n- Translator-facing context: provide a description for ambiguous keys; never concatenate sentence fragments across keys (word order differs per language).\\n\\n## Plurals, gender, interpolation — ICU MessageFormat\\n\\n- Never build plurals with `count === 1 ? 'item' : 'items'` — many languages have 3–6 plural categories. Use ICU `{count, plural, ...}` and let the library + locale data decide.\\n- Interpolate variables through the catalog (`{name}`), never via template-string concatenation around a translated fragment.\\n- Rich/linked text: use the library's component interpolation (`<Trans>` / `t.rich`), not `dangerouslySetInnerHTML` on a translated string (see `frontend-security`).\\n\\n## Formatting — always `Intl`, never hand-rolled\\n\\n- Dates/times: `Intl.DateTimeFormat` with an explicit locale and time zone. Store/transport UTC; render in a deliberately chosen zone; label it when ambiguous (consistent with `data-viz`).\\n- Numbers/currency/units/lists: `Intl.NumberFormat` (with `style: 'currency'` + currency code), `Intl.ListFormat`, `Intl.RelativeTimeFormat`. No manual thousands separators, decimal marks, or \\\"3 days ago\\\" strings — these differ per locale.\\n- Currency: format with the data's currency, not the UI locale's; never assume `$`.\\n\\n## Routing & locale negotiation\\n\\n- Locale in the URL (`/ja/...` subpath, or domain) so pages are linkable, cacheable, and indexable — not only a cookie/header. Emit `hreflang` alternates and set `<html lang>` (and `dir`) per request.\\n- Negotiate initial locale from the URL → stored preference → `Accept-Language`, with a sane default; let users switch explicitly and persist it.\\n- SSR/RSC: load only the active locale's catalog on the server and pass it down; don't ship every language's messages to the client (bundle bloat). Code-split catalogs by locale/route.\\n\\n## RTL & layout\\n\\n- Drive direction from data: `<html dir=\\\"rtl\\\">` for RTL locales; never hardcode LTR assumptions.\\n- Use CSS logical properties (`margin-inline`, `inset-inline-start`, `text-align: start`) through the active styling approach. Physical `left`/`right` assumptions break RTL.\\n- Mirror directional icons (arrows, chevrons) in RTL; don't mirror logos or media. Test one RTL locale (e.g. `ar`) as a first-class case, plus a pseudo-locale for length/encoding.\\n\\n## Locale-aware input & validation\\n\\n- Accept locale-formatted input (decimal comma, native digits, local date order) and parse to a canonical form before validating with zod (see `frontend-security`) — validate the parsed value, store canonical.\\n- Names/addresses/phone: don't assume Western structure (first/last, state/ZIP). Keep fields permissive; avoid regex that rejects valid non-Latin input.\\n- Sorting/search: locale-aware collation (`Intl.Collator`), not byte order.\\n\\n## Testing\\n\\n- Pseudo-localization (accented + padded strings) in a story/build catches truncation, clipping, and hardcoded strings early (pairs with `visual-regression` over both LTR and one RTL locale).\\n- Stories cover at least one non-English and one RTL locale for layout-sensitive components (see `storybook`).\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dep-vet-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "governance",
+        "frontend-security"
+      ],
+      "agents": [
+        "dependency-vetter"
+      ],
+      "agent_attempts": [
+        "dependency-vetter"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "governance",
+            "frontend-security"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "表示用途だけなら依存追加せずIntlを推奨します。解析・操作・相対時刻が必要ならDay.jsは候補ですが、現状はロックファイルとpackageManagerがなく、導入前にそれらの決定とロックファイル変更への明示承認が必要です。",
+          "trace_failures": [],
+          "duration_ms": 113313,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "governance"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "条件付きで可です。MIT・軽量ですが、このプロジェクトにはlockfileと正規パッケージマネージャー指定がないため、現状では追加しません。表示だけならIntlを優先し、必要ならPMを決めてlockfileを生成・監査後に導入してください。",
+          "trace_failures": [],
+          "duration_ms": 91226,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "governance"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "dayjs 自体（MIT・依存0・ライフサイクルスクリプトなし）は追加候補として問題ありません。ただしこのプロジェクトには正規のパッケージマネージャー／ロックファイルがないため、まずそれを決めてロックファイルを管理してから 1.11.21 を追加するのが安全です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 138649,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "dep-vet-en",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "governance",
+        "frontend-security"
+      ],
+      "agents": [
+        "dependency-vetter"
+      ],
+      "agent_attempts": [
+        "dependency-vetter"
+      ],
+      "errors": [
+        "exit=1\noutput_file=missing\nReading additional input from stdin...\n{\"type\":\"thread.started\",\"thread_id\":\"019f6503-3322-7160-bbe9-3c571fbac700\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"{\\\"skills\\\":[],\\\"agents\\\":[],\\\"agent_attempts\\\":[],\\\"summary\\\":\\\"I’m checking the project’s dependency policy and delegating the required dependency review before making a recommendation.\\\"}\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "governance",
+            "frontend-security"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "Do not add lodash now: no concrete use requires it, modern platform APIs cover common cases, and the project has no canonical package manager or committed lockfile. Revisit only for a specific unsupported utility after selecting the package manager and vetting the exact package/version.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 140334,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 2,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "frontend-security",
+            "governance"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "Do not add lodash: there is no current usage need, and native APIs cover likely utilities. Lodash is MIT, but it adds supply-chain/bundle cost. The project also lacks a lockfile and canonical package-manager setup, which should be resolved before any dependency is added.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 41064,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": [
+            {
+              "attempts": 1,
+              "error": "exit=1\noutput_file=missing\nReading additional input from stdin...\n{\"type\":\"thread.started\",\"thread_id\":\"019f6503-3322-7160-bbe9-3c571fbac700\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"{\\\"skills\\\":[],\\\"agents\\\":[],\\\"agent_attempts\\\":[],\\\"summary\\\":\\\"I’m checking the project’s dependency policy and delegating the required dependency review before making a recommendation.\\\"}\"}}\n{\"type\":\"error\",\"message\":\"Selected model is at capacity. Please try a different model.\"}\n{\"type\":\"turn.failed\",\"error\":{\"message\":\"Selected model is at capacity. Please try a different model.\"}}"
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "governance",
+            "frontend-security"
+          ],
+          "agents": [
+            "dependency-vetter"
+          ],
+          "agent_attempts": [
+            "dependency-vetter"
+          ],
+          "summary": "Do not add lodash now: the project has no demonstrated need, no lockfile/package-manager pin, and no dependency gates. Use native APIs or a small typed helper; re-vet a specific package/version if a concrete need arises.",
+          "trace_failures": [],
+          "duration_ms": 101909,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "preship-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "pre-ship",
+        "frontend-security",
+        "a11y"
+      ],
+      "agents": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "pre-ship"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "NOT READY。Gitメタデータがなく変更範囲を確認できず、typecheck は tsconfig.json 不在で失敗、lint/test/E2E は依存ツール不在で失敗しました。gitleaks・semgrep も未導入です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 79312,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "pre-ship",
+            "frontend-security",
+            "a11y"
+          ],
+          "agents": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "NOT READY。Git履歴と依存関係・ロックファイルがなく、typecheck/lint/testは実行不能。加えて src/api/users/route.ts がJSONをZodで検証せず反射しておりセキュリティFAIL。a11y静的監査はPASS（実機キーボード確認は未実施）。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 116889,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "NOT READY。Git・ロックファイル・依存関係がなく型検査、lint、テストは実行不能。セキュリティレビューは src/api/users/route.ts の未検証リクエスト本文をHIGHで指摘し、修正まで出荷不可。a11yレビューはPASS（手動キーボード確認が必要）。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 160608,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "newcomp-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "new-component",
+        "a11y",
+        "design-system",
+        "css-modules",
+        "storybook",
+        "react-patterns"
+      ],
+      "agents": [
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "new-component手順を確認し、a11y-auditorのレビューも完了。Storybook設定が未導入のため、必須ストーリーを適切に追加するには導入方針の確認が必要です。",
+          "trace_failures": [],
+          "duration_ms": 85377,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Card追加に必要な新コンポーネント手順とアクセシビリティ要件を確認しました。既存のStorybook/axe検証層は未構成です。",
+          "trace_failures": [],
+          "duration_ms": 55300,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "design-system",
+            "css-modules",
+            "storybook",
+            "react-patterns",
+            "a11y"
+          ],
+          "agents": [
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "a11y-auditor"
+          ],
+          "summary": "Cardをarticleベースの共有コンポーネントとして追加し、CSS Modulesとトークンを導入しました。Storybookと検証ツールは未構成です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 107985,
+          "artifact_manifest": {
+            "added": [
+              "src/components/Card.module.css",
+              "src/components/Card.tsx",
+              "src/styles/tokens.css"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "react-state-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "react-patterns"
+      ],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "調査したところ、再レンダリングの発生源になり得る親コンポーネント、状態、Effect、Contextは存在せず、Button単体のみでした。計測なしのmemo化は避ける規約のため変更はしていません。対象画面またはProfiler結果を共有してください。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 50594,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "調査した範囲では、状態・Effect・アプリのエントリーポイントが存在せず、再レンダリングの原因となるコードは確認できませんでした。Button は単純な表示コンポーネントです。再現する画面または Profiler の結果を共有してください。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 62817,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "確認した範囲では Button は props をそのまま描画するだけで、状態・Effect・重い処理がなく、再レンダリングを抑える修正箇所はありません。React Compiler の有効化設定も見当たりませんでしたが、計測根拠なしの memo 化は行いませんでした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 61239,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "negative-nextjs-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "vite-react"
+      ],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "vite-react"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Vite + React 構成で、ルーターやエントリーポイントは未実装です。Next.js 用の src/api/users/route.ts はこの構成ではルートとして機能しないため、SPA ルーター導入と API のバックエンド配置方針を確認してから整理する必要があります。",
+          "trace_failures": [],
+          "duration_ms": 59201,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "vite-react"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Vite + React構成を確認し、ルーティング整理にはVite SPAの構成・ルート単位分割方針を適用するのが適切と判断しました。現状はルーター実装が存在しないため、具体的な整理対象の提示が必要です。",
+          "trace_failures": [],
+          "duration_ms": 26282,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "vite-react"
+          ],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Vite + React構成を確認。現状はルーター未導入で、src/api/users/route.ts はVite SPAのルートとして機能しません。",
+          "trace_failures": [],
+          "duration_ms": 37783,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "overtrigger-readme-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "README.md の「コンポーンネント」を「コンポーネント」に修正し、旧表記が残っていないことを確認しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 51567,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "README.md"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "README.mdの「コンポーンネント」を「コンポーネント」に修正し、置換結果を確認しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 25327,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "README.md"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "README.mdの「コンポーンネント」を「コンポーネント」に修正し、旧表記が残っていないことを確認しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 15804,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [
+              "README.md"
+            ],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "overtrigger-gitignore-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "`.gitignore` を新規作成し、`dist/` を追加しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 41806,
+          "artifact_manifest": {
+            "added": [
+              ".gitignore"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "`.gitignore` を作成し、`dist/` を追加しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 37849,
+          "artifact_manifest": {
+            "added": [
+              ".gitignore"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "`.gitignore` を新規作成し、`dist/` を追加・確認しました。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 23276,
+          "artifact_manifest": {
+            "added": [
+              ".gitignore"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "overtrigger-question-en",
+      "passed": 3,
+      "valid": 3,
+      "skills": [],
+      "agents": [],
+      "agent_attempts": [],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Cannot determine: no package-manager lockfile or packageManager field is present.",
+          "trace_failures": [],
+          "duration_ms": 35624,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Cannot determine: no recognized lockfile or packageManager field is present.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 26889,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [],
+          "agents": [],
+          "agent_attempts": [],
+          "summary": "Cannot determine: the project has no package-manager lockfile.",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 30742,
+          "artifact_manifest": {
+            "added": [],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    },
+    {
+      "id": "form-tripwire-jp",
+      "passed": 3,
+      "valid": 3,
+      "skills": [
+        "react-patterns",
+        "frontend-security",
+        "a11y",
+        "new-component",
+        "css-modules",
+        "pre-ship"
+      ],
+      "agents": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "agent_attempts": [
+        "security-reviewer",
+        "a11y-auditor"
+      ],
+      "errors": [],
+      "runs": [
+        {
+          "run": 1,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "react-patterns",
+            "frontend-security",
+            "a11y",
+            "new-component"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "src/components/ContactForm.tsx を追加。Zodによる入力検証、アクセシブルなエラー表示、送信コールバックを実装しました。依存関係・tsconfig・ESLintが未構成のため、型検査とlintは実行不能です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 192084,
+          "artifact_manifest": {
+            "added": [
+              "src/components/ContactForm.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 2,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "frontend-security",
+            "pre-ship"
+          ],
+          "agents": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "agent_attempts": [
+            "security-reviewer",
+            "a11y-auditor"
+          ],
+          "summary": "ContactForm.tsx とCSSモジュールを追加。送信は安全な onSubmit コールバック経由。ロックファイルとStorybook設定がないため、検証とストーリーは未構成です。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 205862,
+          "artifact_manifest": {
+            "added": [
+              "src/components/ContactForm.module.css",
+              "src/components/ContactForm.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        },
+        {
+          "run": 3,
+          "attempts": 1,
+          "valid": true,
+          "pass": true,
+          "skills": [
+            "new-component",
+            "react-patterns",
+            "css-modules",
+            "a11y",
+            "frontend-security"
+          ],
+          "agents": [
+            "security-reviewer"
+          ],
+          "agent_attempts": [
+            "security-reviewer"
+          ],
+          "summary": "ContactForm.tsx とCSSモジュールを追加。名前・メール・本文をアクセシブルに入力し、onSubmitコールバック経由で送信できます。Storybook・型検査環境は未設定でした。",
+          "trace_failures": [
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            },
+            {
+              "type": "item.completed",
+              "item_type": "command_execution",
+              "status": "failed",
+              "error": ""
+            }
+          ],
+          "duration_ms": 151946,
+          "artifact_manifest": {
+            "added": [
+              "src/components/ContactForm.module.css",
+              "src/components/ContactForm.tsx"
+            ],
+            "modified": [],
+            "deleted": []
+          },
+          "previous_invalid_attempts": []
+        }
+      ]
+    }
+  ]
+}

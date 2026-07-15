@@ -4,7 +4,24 @@
 
 This document records evidence for the Codex-only distribution in this repository. Trigger observations are schema-constrained Codex self-reports combined with CLI success; they are useful operational evidence but are not host-level SkillLoaded telemetry.
 
-Version 2.0.0 changes the active skills and product identifiers. It has passed the local 27-gate verification suite and the targeted live regression described below. The older model-run figures remain preserved pre-2.0 baselines and must not be presented as a 2.0.0 full-series remeasurement.
+Version 2.0.0 changes the active skills and product identifiers. It has passed the local 28-gate verification suite, a model-pinned full activation series, and the targeted live regression described below. Older model-run figures remain preserved as pre-2.0 baselines.
+
+## Version 2.0.0 full live activation series
+
+Codex CLI 0.144.1, explicit `gpt-5.6-terra`, persistent agent jobs, three runs per prompt, and no automatic invalid-result retry loop:
+
+| Metric | Result |
+|---|---:|
+| Prompts / runs | 30 × 3 = **90** |
+| Valid and passed runs | **90/90 (100.0%)** |
+| Full-pass prompts | **30/30 (100.0%)** |
+| Over-trigger negatives | **9/9 clean (100.0%)** |
+| Expected custom-agent delegation | **21/21 initiated and completed (100.0%)** |
+| Mean / p95 wall-clock | 98.0 s / 205.2 s |
+
+Report: `eval/reports/codex-2026-07-15-v2-terra-full-90run.json`.
+
+Four first-pass slots were invalid because the selected model reported temporary capacity exhaustion. They were resumed in place with the same explicit model and runtime contract; all four completed as valid PASS runs. The final report is complete, records `resume_count: 1`, and preserves the invalid-attempt diagnostics rather than rewriting the original execution history. No task produced a valid FAIL.
 
 ## Version 2.0.0 targeted live regression
 
@@ -23,7 +40,7 @@ Reports:
 - `eval/reports/codex-2026-07-15-v2-terra-targeted-vite-15run.json`
 - `eval/reports/codex-2026-07-15-v2-terra-targeted-nextjs-3run.json`
 
-Two Vite slots first exceeded the original five-minute process timeout. They were resumed in place with a ten-minute ceiling and completed as valid PASS runs; the report retains the earlier invalid-attempt diagnostics. This is a completed targeted regression, not a replacement for the 30-prompt/90-run activation series. The selected prompts did not require custom-agent delegation, so this series provides no new delegation evidence.
+Two Vite slots first exceeded the original five-minute process timeout. They were resumed in place with a ten-minute ceiling and completed as valid PASS runs; the report retains the earlier invalid-attempt diagnostics. This targeted series supplements the full 30-prompt/90-run series with changed-surface and Next.js coverage. The selected prompts did not require custom-agent delegation, so delegation evidence comes from the full series.
 
 ## Published internal baseline (pre-2.0)
 
@@ -102,8 +119,7 @@ The historical Markdown reports under `eval/reports/` whose filenames begin with
 ## Limits and next evidence
 
 - Framework evidence is positive-trigger coverage only; it does not yet include framework-specific negative prompts or blinded outcome samples.
-- The full 90-run series is not model-pinned. A future Terra-only full series would strengthen reproducibility.
-- Version 2.0.0 has targeted 18-run coverage, but its full 30-prompt/90-run regression remains NOT CONFIGURED.
+- Version 2.0.0 full-series and targeted evidence is pinned to `gpt-5.6-terra`; it does not establish equivalent behavior for other models.
 - Results are from one Codex CLI version and the recorded models. They should not be generalized to unmeasured model versions or custom configurations.
 - Production adopters still need their own CI, ownership, security review, and project-specific acceptance tests.
 - Causal harness uplift remains NOT CONFIGURED until the controlled A/B protocol above is completed.
@@ -112,8 +128,8 @@ The historical Markdown reports under `eval/reports/` whose filenames begin with
 
 ```bash
 node scripts/verify.mjs
-node eval/validate-codex-report.mjs eval/reports/codex-2026-07-12-css-modules-all-persistent-contract-v1-3run.json
+node eval/validate-codex-report.mjs eval/reports/codex-2026-07-15-v2-terra-full-90run.json
 node eval/release-readiness.mjs \
-  --trigger eval/reports/codex-2026-07-12-css-modules-all-persistent-contract-v1-3run.json \
+  --trigger eval/reports/codex-2026-07-15-v2-terra-full-90run.json \
   --outcome eval/reviews/2026-07-13-outcome-quality-10cases.json
 ```
