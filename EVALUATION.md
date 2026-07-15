@@ -4,7 +4,26 @@
 
 This document records evidence for the Codex-only distribution in this repository. Trigger observations are schema-constrained Codex self-reports combined with CLI success; they are useful operational evidence but are not host-level SkillLoaded telemetry.
 
-Version 2.0.0 changes the active skills and product identifiers. It has passed the local 27-gate verification suite, but no 2.0.0 live model series has been run yet. The model-run figures below are preserved pre-2.0 baselines and must not be presented as 2.0.0 remeasurement.
+Version 2.0.0 changes the active skills and product identifiers. It has passed the local 27-gate verification suite and the targeted live regression described below. The older model-run figures remain preserved pre-2.0 baselines and must not be presented as a 2.0.0 full-series remeasurement.
+
+## Version 2.0.0 targeted live regression
+
+Codex CLI 0.144.1, explicit `gpt-5.6-terra`, persistent agent jobs, three runs per prompt, and no invalid-result retry loop:
+
+| Measurement | Result |
+|---|---:|
+| Vite+React changed-surface subset | 5 prompts × 3 = **15/15 valid and PASS** |
+| Over-trigger README negative | **3/3 clean** |
+| Next.js App Router positive task | **3/3 valid and PASS** |
+| Combined | **18/18 valid and PASS** |
+| p95 wall-clock | Vite subset 346.1 s; Next.js 177.7 s |
+
+Reports:
+
+- `eval/reports/codex-2026-07-15-v2-terra-targeted-vite-15run.json`
+- `eval/reports/codex-2026-07-15-v2-terra-targeted-nextjs-3run.json`
+
+Two Vite slots first exceeded the original five-minute process timeout. They were resumed in place with a ten-minute ceiling and completed as valid PASS runs; the report retains the earlier invalid-attempt diagnostics. This is a completed targeted regression, not a replacement for the 30-prompt/90-run activation series. The selected prompts did not require custom-agent delegation, so this series provides no new delegation evidence.
 
 ## Published internal baseline (pre-2.0)
 
@@ -84,6 +103,7 @@ The historical Markdown reports under `eval/reports/` whose filenames begin with
 
 - Framework evidence is positive-trigger coverage only; it does not yet include framework-specific negative prompts or blinded outcome samples.
 - The full 90-run series is not model-pinned. A future Terra-only full series would strengthen reproducibility.
+- Version 2.0.0 has targeted 18-run coverage, but its full 30-prompt/90-run regression remains NOT CONFIGURED.
 - Results are from one Codex CLI version and the recorded models. They should not be generalized to unmeasured model versions or custom configurations.
 - Production adopters still need their own CI, ownership, security review, and project-specific acceptance tests.
 - Causal harness uplift remains NOT CONFIGURED until the controlled A/B protocol above is completed.

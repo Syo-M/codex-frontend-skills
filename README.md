@@ -42,7 +42,7 @@ Custom agents: `security-reviewer`, `a11y-auditor`, `dependency-vetter`, `test-a
 
 ## Quality evidence
 
-The figures below are the published **pre-2.0 baseline** for internal quality, activation behavior, and delivered artifact quality. Version 2.0.0 has passed local verification but has not yet been live remeasured. These figures do **not** establish causal uplift over Codex without this distribution; controlled with/without-skills uplift is currently **NOT CONFIGURED**.
+The broad figures below are the published **pre-2.0 baseline** for internal quality, activation behavior, and delivered artifact quality. Version 2.0.0 adds a targeted Terra regression of **18/18 valid and PASS**, including **3/3 clean** over-trigger negatives; its full 90-run remeasurement remains NOT CONFIGURED. These figures do **not** establish causal uplift over Codex without this distribution; controlled with/without-skills uplift is also **NOT CONFIGURED**.
 
 - Internal rubric: **93.0 / 100.0**（Engineering 94.0 / Security 94.0 / AI/Codex use 91.0）
 - Codex persistent-agent activation: **90/90 valid, 90/90 PASS**
@@ -51,6 +51,7 @@ The figures below are the published **pre-2.0 baseline** for internal quality, a
 - Blinded retained-artifact review: **10/10 PASS**, applicable four-dimension score **92.7%**
 - Model-pinned comparison: `gpt-5.6-terra` is **12/12 PASS** with **12/12** delegations completed. `gpt-5.4-mini` passes the same task contracts **12/12** but delegates **0/12** times.
 - Framework-positive live coverage with Terra: Next.js **3/3**, Astro **3/3**, Tailwind subset **12/12**
+- Version 2.0.0 targeted Terra regression: Vite+React changed-surface subset **15/15**, Next.js **3/3**, combined **18/18 PASS**
 
 Read [EVALUATION.md](EVALUATION.md) for methodology, report paths, and limits. These are model-run evidence, not a guarantee that every project or model will behave identically.
 

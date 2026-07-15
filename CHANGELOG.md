@@ -6,6 +6,7 @@
 
 - Added Codex-focused Vinext/Sites guidance, hydration-ready form patterns, localized schema-validation examples, and explicit UI-skill precedence.
 - Added a machine-readable pre-ship evidence manifest contract that keeps automated evidence, human checks, and unconfigured gates distinct.
+- Added model-pinned v2.0.0 targeted regression evidence: 18/18 valid and PASS with 3/3 clean over-trigger negatives.
 
 ### Changed
 
